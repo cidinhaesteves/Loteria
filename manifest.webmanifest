@@ -1,0 +1,13 @@
+{
+  "name": "Confere Loterias",
+  "short_name": "Confere",
+  "description": "Organize suas apostas das Loterias CAIXA.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f3",
+  "theme_color": "#123b2a",
+  "icons": [
+    {"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
