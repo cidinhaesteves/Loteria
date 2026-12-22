@@ -1,0 +1,46 @@
+{
+  "modalidade": "megasena",
+  "concurso": 1,
+  "data_sorteio": "1996-03-11",
+  "dezenas": [
+    "04",
+    "05",
+    "30",
+    "33",
+    "41",
+    "52"
+  ],
+  "dezenas_ordem_sorteio": [
+    "41",
+    "05",
+    "04",
+    "52",
+    "30",
+    "33"
+  ],
+  "acumulou": true,
+  "premiacao": [
+    {
+      "faixa": "sena",
+      "acertos": 6,
+      "ganhadores": 0,
+      "valor_por_aposta": 0
+    },
+    {
+      "faixa": "quina",
+      "acertos": 5,
+      "ganhadores": 17,
+      "valor_por_aposta": 39158.92
+    },
+    {
+      "faixa": "quadra",
+      "acertos": 4,
+      "ganhadores": 2016,
+      "valor_por_aposta": 330.21
+    }
+  ],
+  "fonte_url": "https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena/1",
+  "fonte_tipo": "servico JSON utilizado pelo portal oficial CAIXA",
+  "status_validacao": "validado_estruturalmente_amostra",
+  "observacao": "Amostra individual conferida contra resposta JSON acessível no serviço do portal. Não representa carga histórica completa nem validação independente do arquivo de download."
+}
