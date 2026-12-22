@@ -71,3 +71,15 @@ A base Mega-Sena só será marcada como pronta quando:
 - todas as linhas passarem nas validações estruturais;
 - uma amostra distribuída entre início, meio, concursos recentes e concursos especiais for comparada com a CAIXA;
 - a versão do arquivo e a data de coleta estiverem registradas.
+
+
+## Fontes adicionais identificadas na pesquisa
+
+- A página oficial da Mega-Sena contém a seção “Download de resultados”, descrita pela própria CAIXA como acesso aos resultados de todos os sorteios já realizados: https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx
+- O Manual de Produtos CAIXA, versão 19 (março de 2026), confirma que o portal permite consultar concursos anteriores e acessar “Download de Resultados”. Também descreve as informações específicas da Mega-Sena. https://www.caixa.gov.br/Downloads/loterias-manual-de-produtos/MANUAL_DE_PRODUTOS_v19.pdf
+- Foi localizado um dataset independente com CSV/JSON e hash publicado, que declara cobrir concursos 1 a 3.099 até 15/12/2026: https://valorfinal.com.br/dados/loteria-megasena. Ele pode ser usado somente como fonte secundária de comparação e teste de integridade, nunca como substituto da fonte CAIXA. O próprio dataset informa que não contém rateio nem ganhadores.
+- Também foi localizado um repositório público com planilha histórica XLSX: https://github.com/AlceuPantoni/loterrrias. É igualmente uma referência secundária, sujeita a conferência contra a CAIXA.
+
+## Atualização da estratégia de validação
+
+A carga inicial deve partir do download histórico oferecido pela página oficial da CAIXA. Fontes independentes podem ajudar a detectar divergências e testar o parser, mas nenhum registro será marcado como validado apenas por coincidir com uma base de terceiros. O arquivo oficial e sua forma de extração ainda precisam ser obtidos e inspecionados em ambiente de coleta; a pesquisa web confirmou a existência do recurso, mas não forneceu diretamente o arquivo binário/HTML para importação automatizada.
