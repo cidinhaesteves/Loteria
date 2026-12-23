@@ -5,6 +5,10 @@ on:
     paths:
       - "assets/megasena-conferidor.js"
       - "scripts/testar_conferidor_megasena.mjs"
+      - "scripts/testar_historico_publicado.mjs"
+      - "data/megasena/**"
+      - "app.js"
+      - "index.html"
       - "package.json"
       - ".github/workflows/testar-conferidor.yml"
   workflow_dispatch:
@@ -19,5 +23,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Executar testes
+      - name: Testar motor de conferência
         run: npm run test:megasena
+      - name: Validar histórico publicado
+        run: node scripts/testar_historico_publicado.mjs
