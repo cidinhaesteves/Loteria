@@ -1,0 +1,1000 @@
+      "data_sorteio": "2024-08-31",
+      "dezenas": [
+        "10",
+        "16",
+        "35",
+        "46",
+        "49",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2770,
+      "data_sorteio": "2024-09-03",
+      "dezenas": [
+        "21",
+        "28",
+        "37",
+        "44",
+        "50",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2771,
+      "data_sorteio": "2024-09-06",
+      "dezenas": [
+        "07",
+        "13",
+        "14",
+        "33",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2772,
+      "data_sorteio": "2024-09-10",
+      "dezenas": [
+        "01",
+        "12",
+        "33",
+        "41",
+        "53",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2773,
+      "data_sorteio": "2024-09-12",
+      "dezenas": [
+        "19",
+        "23",
+        "32",
+        "34",
+        "38",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2774,
+      "data_sorteio": "2024-09-14",
+      "dezenas": [
+        "06",
+        "16",
+        "22",
+        "24",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2775,
+      "data_sorteio": "2024-09-17",
+      "dezenas": [
+        "01",
+        "04",
+        "14",
+        "26",
+        "44",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2776,
+      "data_sorteio": "2024-09-19",
+      "dezenas": [
+        "05",
+        "17",
+        "22",
+        "37",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2777,
+      "data_sorteio": "2024-09-21",
+      "dezenas": [
+        "02",
+        "13",
+        "21",
+        "38",
+        "42",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2778,
+      "data_sorteio": "2024-09-24",
+      "dezenas": [
+        "20",
+        "33",
+        "34",
+        "40",
+        "43",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2779,
+      "data_sorteio": "2024-09-26",
+      "dezenas": [
+        "14",
+        "19",
+        "32",
+        "44",
+        "51",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2780,
+      "data_sorteio": "2024-09-28",
+      "dezenas": [
+        "07",
+        "09",
+        "10",
+        "14",
+        "46",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2781,
+      "data_sorteio": "2024-10-01",
+      "dezenas": [
+        "10",
+        "31",
+        "35",
+        "45",
+        "50",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2782,
+      "data_sorteio": "2024-10-03",
+      "dezenas": [
+        "06",
+        "11",
+        "16",
+        "25",
+        "28",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2783,
+      "data_sorteio": "2024-10-05",
+      "dezenas": [
+        "07",
+        "30",
+        "38",
+        "39",
+        "43",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2784,
+      "data_sorteio": "2024-10-08",
+      "dezenas": [
+        "27",
+        "30",
+        "35",
+        "44",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2785,
+      "data_sorteio": "2024-10-11",
+      "dezenas": [
+        "20",
+        "27",
+        "48",
+        "50",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2786,
+      "data_sorteio": "2024-10-16",
+      "dezenas": [
+        "06",
+        "11",
+        "17",
+        "20",
+        "40",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2787,
+      "data_sorteio": "2024-10-19",
+      "dezenas": [
+        "08",
+        "10",
+        "23",
+        "34",
+        "36",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2788,
+      "data_sorteio": "2024-10-22",
+      "dezenas": [
+        "23",
+        "37",
+        "39",
+        "47",
+        "52",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2789,
+      "data_sorteio": "2024-10-24",
+      "dezenas": [
+        "03",
+        "17",
+        "18",
+        "19",
+        "20",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2790,
+      "data_sorteio": "2024-10-26",
+      "dezenas": [
+        "29",
+        "32",
+        "40",
+        "42",
+        "49",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2791,
+      "data_sorteio": "2024-10-29",
+      "dezenas": [
+        "02",
+        "03",
+        "11",
+        "25",
+        "37",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2792,
+      "data_sorteio": "2024-11-01",
+      "dezenas": [
+        "16",
+        "22",
+        "33",
+        "34",
+        "49",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2793,
+      "data_sorteio": "2024-11-05",
+      "dezenas": [
+        "07",
+        "09",
+        "25",
+        "37",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2794,
+      "data_sorteio": "2024-11-07",
+      "dezenas": [
+        "03",
+        "09",
+        "14",
+        "20",
+        "28",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2795,
+      "data_sorteio": "2024-11-09",
+      "dezenas": [
+        "13",
+        "16",
+        "33",
+        "43",
+        "46",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2796,
+      "data_sorteio": "2024-11-13",
+      "dezenas": [
+        "03",
+        "06",
+        "14",
+        "33",
+        "55",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2797,
+      "data_sorteio": "2024-11-16",
+      "dezenas": [
+        "01",
+        "03",
+        "15",
+        "25",
+        "45",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2798,
+      "data_sorteio": "2024-11-19",
+      "dezenas": [
+        "03",
+        "09",
+        "18",
+        "54",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2799,
+      "data_sorteio": "2024-11-23",
+      "dezenas": [
+        "01",
+        "31",
+        "38",
+        "40",
+        "45",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2800,
+      "data_sorteio": "2024-11-26",
+      "dezenas": [
+        "01",
+        "13",
+        "19",
+        "46",
+        "50",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2801,
+      "data_sorteio": "2024-11-28",
+      "dezenas": [
+        "25",
+        "27",
+        "33",
+        "46",
+        "48",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2802,
+      "data_sorteio": "2024-11-30",
+      "dezenas": [
+        "17",
+        "21",
+        "26",
+        "28",
+        "32",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2803,
+      "data_sorteio": "2024-12-03",
+      "dezenas": [
+        "01",
+        "20",
+        "32",
+        "43",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2804,
+      "data_sorteio": "2024-12-05",
+      "dezenas": [
+        "14",
+        "24",
+        "25",
+        "31",
+        "33",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2805,
+      "data_sorteio": "2024-12-07",
+      "dezenas": [
+        "01",
+        "06",
+        "24",
+        "47",
+        "55",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2806,
+      "data_sorteio": "2024-12-10",
+      "dezenas": [
+        "05",
+        "11",
+        "13",
+        "33",
+        "45",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2807,
+      "data_sorteio": "2024-12-12",
+      "dezenas": [
+        "08",
+        "25",
+        "49",
+        "52",
+        "55",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2808,
+      "data_sorteio": "2024-12-14",
+      "dezenas": [
+        "10",
+        "24",
+        "33",
+        "35",
+        "41",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2809,
+      "data_sorteio": "2024-12-17",
+      "dezenas": [
+        "02",
+        "04",
+        "15",
+        "28",
+        "34",
+        "39"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2810,
+      "data_sorteio": "2024-12-31",
+      "dezenas": [
+        "01",
+        "17",
+        "19",
+        "29",
+        "50",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2811,
+      "data_sorteio": "2025-01-04",
+      "dezenas": [
+        "08",
+        "27",
+        "36",
+        "37",
+        "39",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2812,
+      "data_sorteio": "2025-01-07",
+      "dezenas": [
+        "15",
+        "18",
+        "27",
+        "31",
+        "39",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2813,
+      "data_sorteio": "2025-01-09",
+      "dezenas": [
+        "10",
+        "21",
+        "32",
+        "38",
+        "51",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2814,
+      "data_sorteio": "2025-01-11",
+      "dezenas": [
+        "11",
+        "17",
+        "19",
+        "26",
+        "49",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2815,
+      "data_sorteio": "2025-01-14",
+      "dezenas": [
+        "05",
+        "20",
+        "28",
+        "38",
+        "50",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2816,
+      "data_sorteio": "2025-01-16",
+      "dezenas": [
+        "04",
+        "17",
+        "19",
+        "20",
+        "40",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2817,
+      "data_sorteio": "2025-01-18",
+      "dezenas": [
+        "24",
+        "30",
+        "43",
+        "46",
+        "55",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2818,
+      "data_sorteio": "2025-01-21",
+      "dezenas": [
+        "07",
+        "10",
+        "12",
+        "15",
+        "25",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2819,
+      "data_sorteio": "2025-01-23",
+      "dezenas": [
+        "11",
+        "12",
+        "39",
+        "43",
+        "46",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2820,
+      "data_sorteio": "2025-01-25",
+      "dezenas": [
+        "06",
+        "15",
+        "19",
+        "25",
+        "32",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2821,
+      "data_sorteio": "2025-01-28",
+      "dezenas": [
+        "14",
+        "22",
+        "30",
+        "33",
+        "44",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2822,
+      "data_sorteio": "2025-01-30",
+      "dezenas": [
+        "29",
+        "39",
+        "46",
+        "47",
+        "53",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2823,
+      "data_sorteio": "2025-02-01",
+      "dezenas": [
+        "07",
+        "15",
+        "21",
+        "37",
+        "57",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2824,
+      "data_sorteio": "2025-02-04",
+      "dezenas": [
+        "04",
+        "16",
+        "34",
+        "43",
+        "54",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2825,
+      "data_sorteio": "2025-02-06",
+      "dezenas": [
+        "02",
+        "38",
+        "50",
+        "54",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2826,
+      "data_sorteio": "2025-02-08",
+      "dezenas": [
+        "06",
+        "10",
+        "20",
+        "54",
+        "58",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2827,
+      "data_sorteio": "2025-02-11",
+      "dezenas": [
+        "01",
+        "11",
+        "13",
+        "27",
+        "45",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2828,
+      "data_sorteio": "2025-02-13",
+      "dezenas": [
+        "15",
+        "21",
+        "25",
+        "55",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2829,
+      "data_sorteio": "2025-02-15",
+      "dezenas": [
+        "13",
+        "22",
+        "38",
+        "46",
+        "51",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2830,
+      "data_sorteio": "2025-02-18",
+      "dezenas": [
+        "01",
+        "28",
+        "34",
+        "36",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2831,
+      "data_sorteio": "2025-02-20",
+      "dezenas": [
+        "02",
+        "09",
+        "32",
+        "38",
+        "48",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2832,
+      "data_sorteio": "2025-02-22",
+      "dezenas": [
+        "02",
+        "12",
+        "18",
+        "21",
+        "24",
+        "37"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2833,
+      "data_sorteio": "2025-02-25",
+      "dezenas": [
+        "01",
+        "03",
+        "13",
+        "16",
+        "36",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2834,
+      "data_sorteio": "2025-02-27",
+      "dezenas": [
+        "05",
+        "08",
+        "11",
+        "15",
+        "39",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2835,
+      "data_sorteio": "2025-03-01",
+      "dezenas": [
+        "09",
+        "24",
+        "27",
+        "36",
+        "43",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2836,
+      "data_sorteio": "2025-03-06",
+      "dezenas": [
+        "01",
+        "06",
+        "10",
+        "30",
+        "42",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2837,
+      "data_sorteio": "2025-03-08",
+      "dezenas": [
+        "03",
+        "14",
+        "34",
+        "35",
+        "42",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2838,
+      "data_sorteio": "2025-03-11",
+      "dezenas": [
+        "04",
+        "07",
+        "29",
+        "32",
+        "36",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2839,
+      "data_sorteio": "2025-03-13",
+      "dezenas": [
+        "27",
+        "30",
+        "37",
+        "40",
+        "46",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2840,
+      "data_sorteio": "2025-03-15",
+      "dezenas": [
+        "01",
+        "33",
+        "39",
+        "49",
+        "57",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2841,
+      "data_sorteio": "2025-03-18",
+      "dezenas": [
+        "04",
+        "05",
+        "12",
+        "34",
+        "36",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2842,
+      "data_sorteio": "2025-03-20",
+      "dezenas": [
+        "04",
+        "08",
+        "49",
+        "51",
+        "52",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2843,
+      "data_sorteio": "2025-03-22",
+      "dezenas": [
+        "01",
+        "37",
+        "39",
+        "40",
+        "43",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2844,
+      "data_sorteio": "2025-03-25",
+      "dezenas": [
+        "07",
+        "20",
+        "31",
+        "54",
+        "55",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2845,
+      "data_sorteio": "2025-03-27",
+      "dezenas": [
+        "10",
+        "31",
+        "40",
+        "52",
+        "54",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",

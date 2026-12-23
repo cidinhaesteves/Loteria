@@ -1,0 +1,1000 @@
+{
+  "modalidade": "megasena",
+  "fonte_declarada": "Arquivo histórico fornecido pelo usuário, atribuído à CAIXA",
+  "arquivo_origem": "Mega-Sena.xlsx",
+  "sha256_arquivo_origem": "315b2c84e0cb08025124017bf4976e289bfba60e064b1eac6763493e316dfd2b",
+  "primeiro_concurso": 1,
+  "ultimo_concurso": 3099,
+  "quantidade_concursos": 3099,
+  "data_primeiro_concurso": "1996-03-11",
+  "data_ultimo_concurso": "2026-12-15",
+  "status": "validado_estruturalmente",
+  "observacao": "Base normalizada para conferência de dezenas. A validação estrutural não autentica a origem do arquivo junto à CAIXA.",
+  "concursos": [
+    {
+      "modalidade": "megasena",
+      "concurso": 1,
+      "data_sorteio": "1996-03-11",
+      "dezenas": [
+        "04",
+        "05",
+        "30",
+        "33",
+        "41",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2,
+      "data_sorteio": "1996-03-18",
+      "dezenas": [
+        "09",
+        "37",
+        "39",
+        "41",
+        "43",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 3,
+      "data_sorteio": "1996-03-25",
+      "dezenas": [
+        "10",
+        "11",
+        "29",
+        "30",
+        "36",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 4,
+      "data_sorteio": "1996-04-01",
+      "dezenas": [
+        "01",
+        "05",
+        "06",
+        "27",
+        "42",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 5,
+      "data_sorteio": "1996-04-08",
+      "dezenas": [
+        "01",
+        "02",
+        "06",
+        "16",
+        "19",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 6,
+      "data_sorteio": "1996-04-15",
+      "dezenas": [
+        "07",
+        "13",
+        "19",
+        "22",
+        "40",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 7,
+      "data_sorteio": "1996-04-22",
+      "dezenas": [
+        "03",
+        "05",
+        "20",
+        "21",
+        "38",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 8,
+      "data_sorteio": "1996-04-29",
+      "dezenas": [
+        "04",
+        "17",
+        "37",
+        "38",
+        "47",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 9,
+      "data_sorteio": "1996-05-06",
+      "dezenas": [
+        "08",
+        "43",
+        "54",
+        "55",
+        "56",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 10,
+      "data_sorteio": "1996-05-13",
+      "dezenas": [
+        "04",
+        "18",
+        "21",
+        "25",
+        "38",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 11,
+      "data_sorteio": "1996-05-20",
+      "dezenas": [
+        "15",
+        "25",
+        "37",
+        "38",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 12,
+      "data_sorteio": "1996-05-27",
+      "dezenas": [
+        "04",
+        "16",
+        "19",
+        "20",
+        "27",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 13,
+      "data_sorteio": "1996-06-03",
+      "dezenas": [
+        "18",
+        "32",
+        "47",
+        "50",
+        "54",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 14,
+      "data_sorteio": "1996-06-10",
+      "dezenas": [
+        "02",
+        "16",
+        "23",
+        "27",
+        "47",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 15,
+      "data_sorteio": "1996-06-17",
+      "dezenas": [
+        "12",
+        "33",
+        "35",
+        "51",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 16,
+      "data_sorteio": "1996-06-24",
+      "dezenas": [
+        "20",
+        "32",
+        "34",
+        "49",
+        "58",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 17,
+      "data_sorteio": "1996-07-01",
+      "dezenas": [
+        "06",
+        "10",
+        "13",
+        "19",
+        "20",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 18,
+      "data_sorteio": "1996-07-08",
+      "dezenas": [
+        "23",
+        "27",
+        "36",
+        "37",
+        "42",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 19,
+      "data_sorteio": "1996-07-15",
+      "dezenas": [
+        "05",
+        "10",
+        "12",
+        "24",
+        "25",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 20,
+      "data_sorteio": "1996-07-22",
+      "dezenas": [
+        "11",
+        "25",
+        "28",
+        "30",
+        "33",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 21,
+      "data_sorteio": "1996-07-29",
+      "dezenas": [
+        "06",
+        "33",
+        "36",
+        "46",
+        "49",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 22,
+      "data_sorteio": "1996-08-05",
+      "dezenas": [
+        "01",
+        "09",
+        "31",
+        "38",
+        "46",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 23,
+      "data_sorteio": "1996-08-12",
+      "dezenas": [
+        "17",
+        "37",
+        "39",
+        "51",
+        "52",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 24,
+      "data_sorteio": "1996-08-19",
+      "dezenas": [
+        "01",
+        "08",
+        "14",
+        "28",
+        "33",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 25,
+      "data_sorteio": "1996-08-25",
+      "dezenas": [
+        "24",
+        "43",
+        "50",
+        "54",
+        "55",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 26,
+      "data_sorteio": "1996-09-01",
+      "dezenas": [
+        "10",
+        "22",
+        "50",
+        "53",
+        "57",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 27,
+      "data_sorteio": "1996-09-08",
+      "dezenas": [
+        "13",
+        "17",
+        "20",
+        "33",
+        "44",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 28,
+      "data_sorteio": "1996-09-15",
+      "dezenas": [
+        "03",
+        "06",
+        "22",
+        "24",
+        "54",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 29,
+      "data_sorteio": "1996-09-22",
+      "dezenas": [
+        "03",
+        "08",
+        "14",
+        "43",
+        "56",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 30,
+      "data_sorteio": "1996-09-29",
+      "dezenas": [
+        "07",
+        "14",
+        "15",
+        "29",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 31,
+      "data_sorteio": "1996-10-06",
+      "dezenas": [
+        "17",
+        "19",
+        "28",
+        "45",
+        "48",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 32,
+      "data_sorteio": "1996-10-13",
+      "dezenas": [
+        "05",
+        "14",
+        "33",
+        "36",
+        "43",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 33,
+      "data_sorteio": "1996-10-20",
+      "dezenas": [
+        "05",
+        "17",
+        "33",
+        "39",
+        "42",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 34,
+      "data_sorteio": "1996-10-27",
+      "dezenas": [
+        "13",
+        "15",
+        "17",
+        "40",
+        "53",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 35,
+      "data_sorteio": "1996-11-03",
+      "dezenas": [
+        "04",
+        "16",
+        "21",
+        "23",
+        "54",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 36,
+      "data_sorteio": "1996-11-10",
+      "dezenas": [
+        "03",
+        "13",
+        "17",
+        "25",
+        "29",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 37,
+      "data_sorteio": "1996-11-17",
+      "dezenas": [
+        "06",
+        "07",
+        "22",
+        "38",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 38,
+      "data_sorteio": "1996-11-24",
+      "dezenas": [
+        "10",
+        "42",
+        "43",
+        "45",
+        "54",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 39,
+      "data_sorteio": "1996-12-01",
+      "dezenas": [
+        "12",
+        "16",
+        "37",
+        "45",
+        "52",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 40,
+      "data_sorteio": "1996-12-08",
+      "dezenas": [
+        "03",
+        "05",
+        "08",
+        "12",
+        "46",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 41,
+      "data_sorteio": "1996-12-15",
+      "dezenas": [
+        "12",
+        "26",
+        "35",
+        "38",
+        "39",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 42,
+      "data_sorteio": "1996-12-22",
+      "dezenas": [
+        "07",
+        "11",
+        "19",
+        "24",
+        "33",
+        "36"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 43,
+      "data_sorteio": "1996-12-29",
+      "dezenas": [
+        "02",
+        "06",
+        "17",
+        "25",
+        "26",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 44,
+      "data_sorteio": "1997-01-05",
+      "dezenas": [
+        "14",
+        "18",
+        "29",
+        "38",
+        "44",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 45,
+      "data_sorteio": "1997-01-12",
+      "dezenas": [
+        "07",
+        "30",
+        "37",
+        "44",
+        "53",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 46,
+      "data_sorteio": "1997-01-19",
+      "dezenas": [
+        "01",
+        "23",
+        "24",
+        "32",
+        "46",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 47,
+      "data_sorteio": "1997-01-26",
+      "dezenas": [
+        "03",
+        "17",
+        "25",
+        "35",
+        "48",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 48,
+      "data_sorteio": "1997-02-02",
+      "dezenas": [
+        "02",
+        "05",
+        "28",
+        "34",
+        "47",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 49,
+      "data_sorteio": "1997-02-09",
+      "dezenas": [
+        "07",
+        "13",
+        "33",
+        "35",
+        "43",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 50,
+      "data_sorteio": "1997-02-16",
+      "dezenas": [
+        "06",
+        "16",
+        "21",
+        "44",
+        "57",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 51,
+      "data_sorteio": "1997-02-23",
+      "dezenas": [
+        "17",
+        "23",
+        "24",
+        "25",
+        "42",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 52,
+      "data_sorteio": "1997-03-02",
+      "dezenas": [
+        "15",
+        "30",
+        "38",
+        "46",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 53,
+      "data_sorteio": "1997-03-09",
+      "dezenas": [
+        "03",
+        "13",
+        "16",
+        "38",
+        "42",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 54,
+      "data_sorteio": "1997-03-16",
+      "dezenas": [
+        "05",
+        "09",
+        "18",
+        "21",
+        "36",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 55,
+      "data_sorteio": "1997-03-23",
+      "dezenas": [
+        "02",
+        "14",
+        "23",
+        "29",
+        "38",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 56,
+      "data_sorteio": "1997-03-30",
+      "dezenas": [
+        "02",
+        "07",
+        "20",
+        "35",
+        "51",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 57,
+      "data_sorteio": "1997-04-06",
+      "dezenas": [
+        "07",
+        "16",
+        "17",
+        "27",
+        "34",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 58,
+      "data_sorteio": "1997-04-13",
+      "dezenas": [
+        "12",
+        "27",
+        "30",
+        "37",
+        "44",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 59,
+      "data_sorteio": "1997-04-20",
+      "dezenas": [
+        "02",
+        "08",
+        "13",
+        "28",
+        "34",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 60,
+      "data_sorteio": "1997-04-27",
+      "dezenas": [
+        "03",
+        "14",
+        "15",
+        "20",
+        "21",
+        "38"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 61,
+      "data_sorteio": "1997-05-04",
+      "dezenas": [
+        "08",
+        "18",
+        "29",
+        "42",
+        "44",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 62,
+      "data_sorteio": "1997-05-11",
+      "dezenas": [
+        "06",
+        "08",
+        "13",
+        "24",
+        "31",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 63,
+      "data_sorteio": "1997-05-18",
+      "dezenas": [
+        "09",
+        "25",
+        "26",
+        "40",
+        "41",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 64,
+      "data_sorteio": "1997-05-25",
+      "dezenas": [
+        "08",
+        "12",
+        "23",
+        "50",
+        "54",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 65,
+      "data_sorteio": "1997-06-01",
+      "dezenas": [
+        "01",
+        "05",
+        "20",
+        "25",
+        "32",
+        "34"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 66,
+      "data_sorteio": "1997-06-08",
+      "dezenas": [
+        "12",
+        "13",
+        "15",
+        "26",
+        "33",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 67,
+      "data_sorteio": "1997-06-15",
+      "dezenas": [
+        "12",
+        "14",
+        "17",
+        "27",
+        "47",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 68,
+      "data_sorteio": "1997-06-22",
+      "dezenas": [
+        "01",
+        "03",
+        "12",
+        "13",
+        "53",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 69,
+      "data_sorteio": "1997-06-29",
+      "dezenas": [
+        "25",
+        "34",
+        "45",
+        "53",
+        "56",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 70,
+      "data_sorteio": "1997-07-06",
+      "dezenas": [
+        "17",
+        "23",
+        "27",
+        "40",
+        "43",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 71,
+      "data_sorteio": "1997-07-13",
+      "dezenas": [
+        "16",
+        "27",
+        "33",
+        "43",
+        "45",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 72,
+      "data_sorteio": "1997-07-20",
+      "dezenas": [
+        "01",
+        "19",
+        "34",
+        "43",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 73,
+      "data_sorteio": "1997-07-27",
+      "dezenas": [
+        "25",
+        "26",
+        "28",
+        "45",
+        "51",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 74,
+      "data_sorteio": "1997-08-03",
+      "dezenas": [
+        "02",
+        "24",
+        "34",
+        "37",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 75,
+      "data_sorteio": "1997-08-10",
+      "dezenas": [
+        "21",
+        "24",
+        "35",
+        "36",
+        "37",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 76,
+      "data_sorteio": "1997-08-17",
+      "dezenas": [
+        "08",
+        "17",
+        "18",
+        "23",
+        "33",
+        "53"
+      ]

@@ -1,0 +1,1000 @@
+        "47",
+        "50",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 385,
+      "data_sorteio": "2002-08-07",
+      "dezenas": [
+        "05",
+        "12",
+        "16",
+        "18",
+        "22",
+        "24"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 386,
+      "data_sorteio": "2002-08-10",
+      "dezenas": [
+        "17",
+        "35",
+        "36",
+        "39",
+        "43",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 387,
+      "data_sorteio": "2002-08-14",
+      "dezenas": [
+        "22",
+        "28",
+        "29",
+        "43",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 388,
+      "data_sorteio": "2002-08-17",
+      "dezenas": [
+        "23",
+        "36",
+        "48",
+        "52",
+        "53",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 389,
+      "data_sorteio": "2002-08-21",
+      "dezenas": [
+        "05",
+        "14",
+        "18",
+        "43",
+        "46",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 390,
+      "data_sorteio": "2002-08-24",
+      "dezenas": [
+        "07",
+        "12",
+        "22",
+        "34",
+        "38",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 391,
+      "data_sorteio": "2002-08-28",
+      "dezenas": [
+        "04",
+        "07",
+        "15",
+        "16",
+        "35",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 392,
+      "data_sorteio": "2002-08-31",
+      "dezenas": [
+        "15",
+        "23",
+        "31",
+        "39",
+        "47",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 393,
+      "data_sorteio": "2002-09-04",
+      "dezenas": [
+        "06",
+        "12",
+        "35",
+        "36",
+        "40",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 394,
+      "data_sorteio": "2002-09-07",
+      "dezenas": [
+        "05",
+        "15",
+        "35",
+        "42",
+        "45",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 395,
+      "data_sorteio": "2002-09-11",
+      "dezenas": [
+        "10",
+        "11",
+        "14",
+        "20",
+        "31",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 396,
+      "data_sorteio": "2002-09-14",
+      "dezenas": [
+        "06",
+        "18",
+        "34",
+        "42",
+        "45",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 397,
+      "data_sorteio": "2002-09-18",
+      "dezenas": [
+        "01",
+        "02",
+        "05",
+        "24",
+        "32",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 398,
+      "data_sorteio": "2002-09-21",
+      "dezenas": [
+        "07",
+        "16",
+        "22",
+        "28",
+        "36",
+        "37"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 399,
+      "data_sorteio": "2002-09-25",
+      "dezenas": [
+        "11",
+        "16",
+        "27",
+        "47",
+        "55",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 400,
+      "data_sorteio": "2002-09-28",
+      "dezenas": [
+        "10",
+        "13",
+        "28",
+        "29",
+        "54",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 401,
+      "data_sorteio": "2002-10-02",
+      "dezenas": [
+        "11",
+        "18",
+        "43",
+        "44",
+        "50",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 402,
+      "data_sorteio": "2002-10-05",
+      "dezenas": [
+        "05",
+        "16",
+        "27",
+        "43",
+        "56",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 403,
+      "data_sorteio": "2002-10-09",
+      "dezenas": [
+        "07",
+        "16",
+        "27",
+        "31",
+        "46",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 404,
+      "data_sorteio": "2002-10-12",
+      "dezenas": [
+        "01",
+        "24",
+        "28",
+        "38",
+        "40",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 405,
+      "data_sorteio": "2002-10-16",
+      "dezenas": [
+        "24",
+        "29",
+        "34",
+        "47",
+        "57",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 406,
+      "data_sorteio": "2002-10-19",
+      "dezenas": [
+        "02",
+        "12",
+        "32",
+        "38",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 407,
+      "data_sorteio": "2002-10-23",
+      "dezenas": [
+        "02",
+        "18",
+        "22",
+        "49",
+        "51",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 408,
+      "data_sorteio": "2002-10-26",
+      "dezenas": [
+        "14",
+        "28",
+        "33",
+        "44",
+        "49",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 409,
+      "data_sorteio": "2002-10-30",
+      "dezenas": [
+        "18",
+        "25",
+        "26",
+        "31",
+        "34",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 410,
+      "data_sorteio": "2002-11-02",
+      "dezenas": [
+        "08",
+        "24",
+        "31",
+        "36",
+        "38",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 411,
+      "data_sorteio": "2002-11-06",
+      "dezenas": [
+        "10",
+        "12",
+        "31",
+        "38",
+        "45",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 412,
+      "data_sorteio": "2002-11-09",
+      "dezenas": [
+        "05",
+        "12",
+        "14",
+        "21",
+        "45",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 413,
+      "data_sorteio": "2002-11-13",
+      "dezenas": [
+        "02",
+        "04",
+        "29",
+        "33",
+        "35",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 414,
+      "data_sorteio": "2002-11-16",
+      "dezenas": [
+        "16",
+        "26",
+        "35",
+        "45",
+        "52",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 415,
+      "data_sorteio": "2002-11-20",
+      "dezenas": [
+        "01",
+        "04",
+        "27",
+        "38",
+        "42",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 416,
+      "data_sorteio": "2002-11-23",
+      "dezenas": [
+        "01",
+        "13",
+        "23",
+        "33",
+        "54",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 417,
+      "data_sorteio": "2002-11-27",
+      "dezenas": [
+        "07",
+        "12",
+        "21",
+        "25",
+        "34",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 418,
+      "data_sorteio": "2002-11-30",
+      "dezenas": [
+        "08",
+        "15",
+        "32",
+        "45",
+        "49",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 419,
+      "data_sorteio": "2002-12-04",
+      "dezenas": [
+        "09",
+        "16",
+        "41",
+        "42",
+        "52",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 420,
+      "data_sorteio": "2002-12-07",
+      "dezenas": [
+        "12",
+        "29",
+        "30",
+        "43",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 421,
+      "data_sorteio": "2002-12-11",
+      "dezenas": [
+        "05",
+        "35",
+        "37",
+        "38",
+        "45",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 422,
+      "data_sorteio": "2002-12-14",
+      "dezenas": [
+        "12",
+        "37",
+        "43",
+        "55",
+        "56",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 423,
+      "data_sorteio": "2002-12-18",
+      "dezenas": [
+        "08",
+        "22",
+        "32",
+        "33",
+        "40",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 424,
+      "data_sorteio": "2002-12-21",
+      "dezenas": [
+        "18",
+        "27",
+        "29",
+        "36",
+        "46",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 425,
+      "data_sorteio": "2002-12-28",
+      "dezenas": [
+        "06",
+        "10",
+        "16",
+        "34",
+        "42",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 426,
+      "data_sorteio": "2003-01-04",
+      "dezenas": [
+        "07",
+        "30",
+        "32",
+        "37",
+        "50",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 427,
+      "data_sorteio": "2003-01-08",
+      "dezenas": [
+        "03",
+        "13",
+        "14",
+        "24",
+        "43",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 428,
+      "data_sorteio": "2003-01-11",
+      "dezenas": [
+        "08",
+        "28",
+        "30",
+        "32",
+        "46",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 429,
+      "data_sorteio": "2003-01-15",
+      "dezenas": [
+        "17",
+        "26",
+        "32",
+        "36",
+        "43",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 430,
+      "data_sorteio": "2003-01-18",
+      "dezenas": [
+        "08",
+        "10",
+        "21",
+        "25",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 431,
+      "data_sorteio": "2003-01-22",
+      "dezenas": [
+        "26",
+        "37",
+        "40",
+        "47",
+        "52",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 432,
+      "data_sorteio": "2003-01-25",
+      "dezenas": [
+        "04",
+        "13",
+        "17",
+        "27",
+        "39",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 433,
+      "data_sorteio": "2003-01-29",
+      "dezenas": [
+        "16",
+        "17",
+        "28",
+        "30",
+        "36",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 434,
+      "data_sorteio": "2003-02-01",
+      "dezenas": [
+        "04",
+        "10",
+        "17",
+        "24",
+        "30",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 435,
+      "data_sorteio": "2003-02-05",
+      "dezenas": [
+        "10",
+        "11",
+        "17",
+        "31",
+        "37",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 436,
+      "data_sorteio": "2003-02-08",
+      "dezenas": [
+        "01",
+        "06",
+        "07",
+        "29",
+        "48",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 437,
+      "data_sorteio": "2003-02-12",
+      "dezenas": [
+        "07",
+        "10",
+        "30",
+        "44",
+        "54",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 438,
+      "data_sorteio": "2003-02-15",
+      "dezenas": [
+        "03",
+        "05",
+        "11",
+        "14",
+        "38",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 439,
+      "data_sorteio": "2003-02-19",
+      "dezenas": [
+        "13",
+        "20",
+        "29",
+        "42",
+        "43",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 440,
+      "data_sorteio": "2003-02-22",
+      "dezenas": [
+        "03",
+        "05",
+        "23",
+        "30",
+        "46",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 441,
+      "data_sorteio": "2003-02-26",
+      "dezenas": [
+        "02",
+        "10",
+        "15",
+        "21",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 442,
+      "data_sorteio": "2003-03-01",
+      "dezenas": [
+        "06",
+        "15",
+        "23",
+        "31",
+        "37",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 443,
+      "data_sorteio": "2003-03-08",
+      "dezenas": [
+        "11",
+        "17",
+        "26",
+        "36",
+        "48",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 444,
+      "data_sorteio": "2003-03-12",
+      "dezenas": [
+        "03",
+        "24",
+        "33",
+        "48",
+        "52",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 445,
+      "data_sorteio": "2003-03-15",
+      "dezenas": [
+        "07",
+        "20",
+        "31",
+        "32",
+        "50",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 446,
+      "data_sorteio": "2003-03-19",
+      "dezenas": [
+        "08",
+        "11",
+        "12",
+        "17",
+        "20",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 447,
+      "data_sorteio": "2003-03-22",
+      "dezenas": [
+        "15",
+        "24",
+        "25",
+        "33",
+        "42",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 448,
+      "data_sorteio": "2003-03-26",
+      "dezenas": [
+        "03",
+        "05",
+        "09",
+        "45",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 449,
+      "data_sorteio": "2003-03-29",
+      "dezenas": [
+        "01",
+        "08",
+        "24",
+        "34",
+        "49",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 450,
+      "data_sorteio": "2003-04-02",
+      "dezenas": [
+        "01",
+        "09",
+        "13",
+        "50",
+        "51",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 451,
+      "data_sorteio": "2003-04-05",
+      "dezenas": [
+        "17",
+        "18",
+        "23",
+        "28",
+        "31",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 452,
+      "data_sorteio": "2003-04-09",
+      "dezenas": [
+        "11",
+        "16",
+        "30",
+        "36",
+        "51",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 453,
+      "data_sorteio": "2003-04-12",
+      "dezenas": [
+        "08",
+        "20",
+        "23",
+        "34",
+        "52",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 454,
+      "data_sorteio": "2003-04-16",
+      "dezenas": [
+        "04",
+        "17",
+        "24",
+        "42",
+        "46",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 455,
+      "data_sorteio": "2003-04-19",
+      "dezenas": [
+        "02",
+        "14",
+        "15",
+        "17",
+        "50",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 456,
+      "data_sorteio": "2003-04-23",
+      "dezenas": [
+        "03",
+        "17",
+        "22",
+        "27",
+        "33",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 457,
+      "data_sorteio": "2003-04-26",
+      "dezenas": [
+        "15",
+        "17",
+        "24",
+        "27",
+        "32",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 458,
+      "data_sorteio": "2003-04-30",
+      "dezenas": [
+        "13",
+        "24",
+        "32",
+        "34",
+        "43",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 459,
+      "data_sorteio": "2003-05-03",
+      "dezenas": [
+        "08",
+        "15",
+        "17",
+        "39",
+        "43",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 460,
+      "data_sorteio": "2003-05-07",
+      "dezenas": [
+        "19",
+        "23",
+        "30",
+        "37",
+        "49",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 461,
+      "data_sorteio": "2003-05-10",
+      "dezenas": [
+        "15",
+        "17",

@@ -1,0 +1,1000 @@
+      "dezenas": [
+        "11",
+        "13",
+        "14",
+        "27",
+        "44",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1693,
+      "data_sorteio": "2015-04-08",
+      "dezenas": [
+        "05",
+        "15",
+        "18",
+        "19",
+        "21",
+        "38"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1694,
+      "data_sorteio": "2015-04-11",
+      "dezenas": [
+        "20",
+        "29",
+        "34",
+        "37",
+        "45",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1695,
+      "data_sorteio": "2015-04-15",
+      "dezenas": [
+        "24",
+        "36",
+        "38",
+        "43",
+        "44",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1696,
+      "data_sorteio": "2015-04-18",
+      "dezenas": [
+        "01",
+        "12",
+        "17",
+        "31",
+        "37",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1697,
+      "data_sorteio": "2015-04-22",
+      "dezenas": [
+        "08",
+        "23",
+        "30",
+        "51",
+        "53",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1698,
+      "data_sorteio": "2015-04-25",
+      "dezenas": [
+        "11",
+        "13",
+        "24",
+        "28",
+        "44",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1699,
+      "data_sorteio": "2015-04-29",
+      "dezenas": [
+        "01",
+        "06",
+        "10",
+        "30",
+        "33",
+        "38"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1700,
+      "data_sorteio": "2015-05-02",
+      "dezenas": [
+        "15",
+        "18",
+        "41",
+        "48",
+        "50",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1701,
+      "data_sorteio": "2015-05-05",
+      "dezenas": [
+        "03",
+        "09",
+        "18",
+        "32",
+        "40",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1702,
+      "data_sorteio": "2015-05-07",
+      "dezenas": [
+        "17",
+        "19",
+        "33",
+        "35",
+        "39",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1703,
+      "data_sorteio": "2015-05-09",
+      "dezenas": [
+        "03",
+        "23",
+        "26",
+        "35",
+        "39",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1704,
+      "data_sorteio": "2015-05-13",
+      "dezenas": [
+        "01",
+        "07",
+        "11",
+        "32",
+        "51",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1705,
+      "data_sorteio": "2015-05-16",
+      "dezenas": [
+        "25",
+        "27",
+        "29",
+        "37",
+        "50",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1706,
+      "data_sorteio": "2015-05-20",
+      "dezenas": [
+        "12",
+        "31",
+        "34",
+        "36",
+        "48",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1707,
+      "data_sorteio": "2015-05-23",
+      "dezenas": [
+        "07",
+        "16",
+        "20",
+        "27",
+        "36",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1708,
+      "data_sorteio": "2015-05-27",
+      "dezenas": [
+        "17",
+        "29",
+        "32",
+        "38",
+        "45",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1709,
+      "data_sorteio": "2015-05-30",
+      "dezenas": [
+        "07",
+        "19",
+        "30",
+        "35",
+        "42",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1710,
+      "data_sorteio": "2015-06-03",
+      "dezenas": [
+        "07",
+        "21",
+        "28",
+        "56",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1711,
+      "data_sorteio": "2015-06-06",
+      "dezenas": [
+        "22",
+        "26",
+        "38",
+        "39",
+        "45",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1712,
+      "data_sorteio": "2015-06-10",
+      "dezenas": [
+        "02",
+        "12",
+        "19",
+        "29",
+        "50",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1713,
+      "data_sorteio": "2015-06-13",
+      "dezenas": [
+        "03",
+        "10",
+        "16",
+        "23",
+        "27",
+        "29"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1714,
+      "data_sorteio": "2015-06-17",
+      "dezenas": [
+        "02",
+        "08",
+        "24",
+        "36",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1715,
+      "data_sorteio": "2015-06-20",
+      "dezenas": [
+        "16",
+        "20",
+        "35",
+        "40",
+        "53",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1716,
+      "data_sorteio": "2015-06-24",
+      "dezenas": [
+        "02",
+        "25",
+        "36",
+        "41",
+        "42",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1717,
+      "data_sorteio": "2015-06-27",
+      "dezenas": [
+        "02",
+        "09",
+        "16",
+        "37",
+        "44",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1718,
+      "data_sorteio": "2015-07-01",
+      "dezenas": [
+        "04",
+        "30",
+        "31",
+        "32",
+        "47",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1719,
+      "data_sorteio": "2015-07-04",
+      "dezenas": [
+        "01",
+        "22",
+        "31",
+        "34",
+        "44",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1720,
+      "data_sorteio": "2015-07-07",
+      "dezenas": [
+        "18",
+        "23",
+        "31",
+        "39",
+        "49",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1721,
+      "data_sorteio": "2015-07-09",
+      "dezenas": [
+        "04",
+        "12",
+        "19",
+        "33",
+        "36",
+        "38"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1722,
+      "data_sorteio": "2015-07-11",
+      "dezenas": [
+        "09",
+        "23",
+        "39",
+        "41",
+        "49",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1723,
+      "data_sorteio": "2015-07-15",
+      "dezenas": [
+        "14",
+        "27",
+        "30",
+        "46",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1724,
+      "data_sorteio": "2015-07-18",
+      "dezenas": [
+        "27",
+        "33",
+        "37",
+        "39",
+        "58",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1725,
+      "data_sorteio": "2015-07-22",
+      "dezenas": [
+        "16",
+        "18",
+        "26",
+        "30",
+        "31",
+        "34"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1726,
+      "data_sorteio": "2015-07-25",
+      "dezenas": [
+        "03",
+        "10",
+        "42",
+        "49",
+        "54",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1727,
+      "data_sorteio": "2015-07-29",
+      "dezenas": [
+        "04",
+        "06",
+        "19",
+        "20",
+        "40",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1728,
+      "data_sorteio": "2015-08-01",
+      "dezenas": [
+        "03",
+        "08",
+        "28",
+        "39",
+        "42",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1729,
+      "data_sorteio": "2015-08-04",
+      "dezenas": [
+        "07",
+        "14",
+        "23",
+        "43",
+        "44",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1730,
+      "data_sorteio": "2015-08-06",
+      "dezenas": [
+        "01",
+        "10",
+        "17",
+        "24",
+        "42",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1731,
+      "data_sorteio": "2015-08-08",
+      "dezenas": [
+        "05",
+        "18",
+        "27",
+        "43",
+        "49",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1732,
+      "data_sorteio": "2015-08-12",
+      "dezenas": [
+        "25",
+        "34",
+        "38",
+        "45",
+        "53",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1733,
+      "data_sorteio": "2015-08-15",
+      "dezenas": [
+        "03",
+        "05",
+        "09",
+        "14",
+        "41",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1734,
+      "data_sorteio": "2015-08-19",
+      "dezenas": [
+        "12",
+        "17",
+        "25",
+        "29",
+        "41",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1735,
+      "data_sorteio": "2015-08-22",
+      "dezenas": [
+        "06",
+        "16",
+        "33",
+        "34",
+        "45",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1736,
+      "data_sorteio": "2015-08-26",
+      "dezenas": [
+        "12",
+        "13",
+        "24",
+        "29",
+        "32",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1737,
+      "data_sorteio": "2015-08-29",
+      "dezenas": [
+        "05",
+        "08",
+        "42",
+        "50",
+        "51",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1738,
+      "data_sorteio": "2015-09-02",
+      "dezenas": [
+        "12",
+        "28",
+        "37",
+        "46",
+        "48",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1739,
+      "data_sorteio": "2015-09-05",
+      "dezenas": [
+        "09",
+        "10",
+        "17",
+        "32",
+        "34",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1740,
+      "data_sorteio": "2015-09-09",
+      "dezenas": [
+        "10",
+        "15",
+        "25",
+        "38",
+        "47",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1741,
+      "data_sorteio": "2015-09-12",
+      "dezenas": [
+        "15",
+        "18",
+        "20",
+        "32",
+        "48",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1742,
+      "data_sorteio": "2015-09-16",
+      "dezenas": [
+        "11",
+        "19",
+        "21",
+        "23",
+        "27",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1743,
+      "data_sorteio": "2015-09-19",
+      "dezenas": [
+        "04",
+        "10",
+        "29",
+        "31",
+        "34",
+        "35"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1744,
+      "data_sorteio": "2015-09-23",
+      "dezenas": [
+        "09",
+        "12",
+        "14",
+        "29",
+        "42",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1745,
+      "data_sorteio": "2015-09-26",
+      "dezenas": [
+        "09",
+        "13",
+        "18",
+        "47",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1746,
+      "data_sorteio": "2015-09-30",
+      "dezenas": [
+        "06",
+        "18",
+        "37",
+        "40",
+        "41",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1747,
+      "data_sorteio": "2015-10-03",
+      "dezenas": [
+        "06",
+        "33",
+        "34",
+        "48",
+        "53",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1748,
+      "data_sorteio": "2015-10-07",
+      "dezenas": [
+        "02",
+        "10",
+        "13",
+        "41",
+        "49",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1749,
+      "data_sorteio": "2015-10-10",
+      "dezenas": [
+        "03",
+        "13",
+        "14",
+        "29",
+        "33",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1750,
+      "data_sorteio": "2015-10-13",
+      "dezenas": [
+        "15",
+        "17",
+        "20",
+        "31",
+        "41",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1751,
+      "data_sorteio": "2015-10-15",
+      "dezenas": [
+        "15",
+        "22",
+        "23",
+        "42",
+        "51",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1752,
+      "data_sorteio": "2015-10-17",
+      "dezenas": [
+        "09",
+        "36",
+        "37",
+        "53",
+        "55",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1753,
+      "data_sorteio": "2015-10-21",
+      "dezenas": [
+        "08",
+        "15",
+        "29",
+        "35",
+        "45",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1754,
+      "data_sorteio": "2015-10-24",
+      "dezenas": [
+        "20",
+        "27",
+        "30",
+        "31",
+        "40",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1755,
+      "data_sorteio": "2015-10-28",
+      "dezenas": [
+        "02",
+        "05",
+        "08",
+        "18",
+        "30",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1756,
+      "data_sorteio": "2015-10-31",
+      "dezenas": [
+        "06",
+        "13",
+        "14",
+        "28",
+        "35",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1757,
+      "data_sorteio": "2015-11-04",
+      "dezenas": [
+        "13",
+        "25",
+        "28",
+        "37",
+        "43",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1758,
+      "data_sorteio": "2015-11-07",
+      "dezenas": [
+        "06",
+        "11",
+        "16",
+        "23",
+        "36",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1759,
+      "data_sorteio": "2015-11-10",
+      "dezenas": [
+        "02",
+        "14",
+        "21",
+        "22",
+        "51",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1760,
+      "data_sorteio": "2015-11-13",
+      "dezenas": [
+        "10",
+        "24",
+        "25",
+        "36",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1761,
+      "data_sorteio": "2015-11-14",
+      "dezenas": [
+        "09",
+        "10",
+        "36",
+        "50",
+        "53",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1762,
+      "data_sorteio": "2015-11-18",
+      "dezenas": [
+        "26",
+        "32",
+        "42",
+        "45",
+        "55",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1763,
+      "data_sorteio": "2015-11-21",
+      "dezenas": [
+        "09",
+        "12",
+        "15",
+        "21",
+        "31",
+        "36"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1764,
+      "data_sorteio": "2015-11-25",
+      "dezenas": [
+        "06",
+        "07",
+        "29",
+        "39",
+        "41",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1765,
+      "data_sorteio": "2015-11-28",
+      "dezenas": [
+        "01",
+        "06",
+        "28",
+        "37",
+        "56",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1766,
+      "data_sorteio": "2015-12-02",
+      "dezenas": [
+        "22",
+        "23",
+        "41",
+        "46",
+        "53",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1767,
+      "data_sorteio": "2015-12-05",
+      "dezenas": [
+        "16",
+        "26",
+        "35",
+        "39",
+        "44",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1768,
+      "data_sorteio": "2015-12-09",
+      "dezenas": [
+        "05",
+        "07",
+        "11",
+        "34",
+        "35",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1769,

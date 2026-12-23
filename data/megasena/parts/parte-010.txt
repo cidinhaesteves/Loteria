@@ -1,0 +1,1000 @@
+      "dezenas": [
+        "11",
+        "18",
+        "33",
+        "57",
+        "58",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 693,
+      "data_sorteio": "2005-08-24",
+      "dezenas": [
+        "13",
+        "14",
+        "17",
+        "31",
+        "41",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 694,
+      "data_sorteio": "2005-08-27",
+      "dezenas": [
+        "15",
+        "19",
+        "29",
+        "37",
+        "41",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 695,
+      "data_sorteio": "2005-08-31",
+      "dezenas": [
+        "06",
+        "11",
+        "13",
+        "21",
+        "40",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 696,
+      "data_sorteio": "2005-09-03",
+      "dezenas": [
+        "09",
+        "16",
+        "34",
+        "37",
+        "53",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 697,
+      "data_sorteio": "2005-09-10",
+      "dezenas": [
+        "28",
+        "31",
+        "32",
+        "35",
+        "51",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 698,
+      "data_sorteio": "2005-09-14",
+      "dezenas": [
+        "08",
+        "12",
+        "22",
+        "27",
+        "43",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 699,
+      "data_sorteio": "2005-09-19",
+      "dezenas": [
+        "17",
+        "23",
+        "48",
+        "50",
+        "53",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 700,
+      "data_sorteio": "2005-09-21",
+      "dezenas": [
+        "02",
+        "03",
+        "14",
+        "24",
+        "31",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 701,
+      "data_sorteio": "2005-09-24",
+      "dezenas": [
+        "01",
+        "13",
+        "23",
+        "31",
+        "48",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 702,
+      "data_sorteio": "2005-09-28",
+      "dezenas": [
+        "01",
+        "18",
+        "45",
+        "56",
+        "57",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 703,
+      "data_sorteio": "2005-10-01",
+      "dezenas": [
+        "02",
+        "11",
+        "24",
+        "27",
+        "30",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 704,
+      "data_sorteio": "2005-10-05",
+      "dezenas": [
+        "02",
+        "04",
+        "18",
+        "27",
+        "34",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 705,
+      "data_sorteio": "2005-10-08",
+      "dezenas": [
+        "03",
+        "11",
+        "13",
+        "15",
+        "26",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 706,
+      "data_sorteio": "2005-10-15",
+      "dezenas": [
+        "02",
+        "07",
+        "10",
+        "17",
+        "22",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 707,
+      "data_sorteio": "2005-10-19",
+      "dezenas": [
+        "01",
+        "08",
+        "10",
+        "36",
+        "43",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 708,
+      "data_sorteio": "2005-10-22",
+      "dezenas": [
+        "07",
+        "09",
+        "13",
+        "39",
+        "45",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 709,
+      "data_sorteio": "2005-10-26",
+      "dezenas": [
+        "04",
+        "06",
+        "09",
+        "22",
+        "29",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 710,
+      "data_sorteio": "2005-10-29",
+      "dezenas": [
+        "05",
+        "25",
+        "34",
+        "39",
+        "46",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 711,
+      "data_sorteio": "2005-11-05",
+      "dezenas": [
+        "05",
+        "10",
+        "33",
+        "40",
+        "41",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 712,
+      "data_sorteio": "2005-11-09",
+      "dezenas": [
+        "07",
+        "08",
+        "35",
+        "43",
+        "53",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 713,
+      "data_sorteio": "2005-11-12",
+      "dezenas": [
+        "01",
+        "12",
+        "16",
+        "26",
+        "46",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 714,
+      "data_sorteio": "2005-11-16",
+      "dezenas": [
+        "07",
+        "08",
+        "17",
+        "35",
+        "39",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 715,
+      "data_sorteio": "2005-11-19",
+      "dezenas": [
+        "04",
+        "12",
+        "24",
+        "33",
+        "36",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 716,
+      "data_sorteio": "2005-11-23",
+      "dezenas": [
+        "02",
+        "07",
+        "16",
+        "29",
+        "32",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 717,
+      "data_sorteio": "2005-11-26",
+      "dezenas": [
+        "06",
+        "17",
+        "23",
+        "28",
+        "35",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 718,
+      "data_sorteio": "2005-11-30",
+      "dezenas": [
+        "07",
+        "21",
+        "33",
+        "35",
+        "39",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 719,
+      "data_sorteio": "2005-12-03",
+      "dezenas": [
+        "03",
+        "32",
+        "37",
+        "39",
+        "47",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 720,
+      "data_sorteio": "2005-12-07",
+      "dezenas": [
+        "12",
+        "31",
+        "44",
+        "51",
+        "54",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 721,
+      "data_sorteio": "2005-12-10",
+      "dezenas": [
+        "03",
+        "14",
+        "23",
+        "25",
+        "36",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 722,
+      "data_sorteio": "2005-12-14",
+      "dezenas": [
+        "09",
+        "18",
+        "36",
+        "44",
+        "57",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 723,
+      "data_sorteio": "2005-12-17",
+      "dezenas": [
+        "01",
+        "06",
+        "16",
+        "36",
+        "50",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 724,
+      "data_sorteio": "2005-12-21",
+      "dezenas": [
+        "17",
+        "27",
+        "34",
+        "48",
+        "51",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 725,
+      "data_sorteio": "2005-12-31",
+      "dezenas": [
+        "03",
+        "09",
+        "35",
+        "37",
+        "41",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 726,
+      "data_sorteio": "2006-01-04",
+      "dezenas": [
+        "01",
+        "05",
+        "07",
+        "37",
+        "40",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 727,
+      "data_sorteio": "2006-01-07",
+      "dezenas": [
+        "04",
+        "12",
+        "14",
+        "30",
+        "42",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 728,
+      "data_sorteio": "2006-01-11",
+      "dezenas": [
+        "08",
+        "13",
+        "24",
+        "32",
+        "42",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 729,
+      "data_sorteio": "2006-01-14",
+      "dezenas": [
+        "05",
+        "18",
+        "33",
+        "43",
+        "56",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 730,
+      "data_sorteio": "2006-01-18",
+      "dezenas": [
+        "02",
+        "15",
+        "16",
+        "45",
+        "50",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 731,
+      "data_sorteio": "2006-01-21",
+      "dezenas": [
+        "06",
+        "15",
+        "16",
+        "23",
+        "28",
+        "35"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 732,
+      "data_sorteio": "2006-01-25",
+      "dezenas": [
+        "06",
+        "17",
+        "19",
+        "49",
+        "50",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 733,
+      "data_sorteio": "2006-01-28",
+      "dezenas": [
+        "02",
+        "12",
+        "26",
+        "31",
+        "43",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 734,
+      "data_sorteio": "2006-02-01",
+      "dezenas": [
+        "27",
+        "29",
+        "43",
+        "44",
+        "45",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 735,
+      "data_sorteio": "2006-02-04",
+      "dezenas": [
+        "09",
+        "15",
+        "38",
+        "40",
+        "42",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 736,
+      "data_sorteio": "2006-02-08",
+      "dezenas": [
+        "01",
+        "21",
+        "38",
+        "41",
+        "49",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 737,
+      "data_sorteio": "2006-02-11",
+      "dezenas": [
+        "11",
+        "12",
+        "24",
+        "32",
+        "33",
+        "38"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 738,
+      "data_sorteio": "2006-02-15",
+      "dezenas": [
+        "14",
+        "15",
+        "26",
+        "30",
+        "42",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 739,
+      "data_sorteio": "2006-02-18",
+      "dezenas": [
+        "06",
+        "10",
+        "35",
+        "45",
+        "49",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 740,
+      "data_sorteio": "2006-02-22",
+      "dezenas": [
+        "12",
+        "16",
+        "28",
+        "29",
+        "47",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 741,
+      "data_sorteio": "2006-02-25",
+      "dezenas": [
+        "24",
+        "26",
+        "27",
+        "36",
+        "39",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 742,
+      "data_sorteio": "2006-03-01",
+      "dezenas": [
+        "02",
+        "07",
+        "17",
+        "34",
+        "41",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 743,
+      "data_sorteio": "2006-03-04",
+      "dezenas": [
+        "20",
+        "23",
+        "25",
+        "32",
+        "54",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 744,
+      "data_sorteio": "2006-03-08",
+      "dezenas": [
+        "04",
+        "12",
+        "23",
+        "26",
+        "39",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 745,
+      "data_sorteio": "2006-03-11",
+      "dezenas": [
+        "02",
+        "16",
+        "21",
+        "37",
+        "43",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 746,
+      "data_sorteio": "2006-03-15",
+      "dezenas": [
+        "01",
+        "10",
+        "12",
+        "25",
+        "49",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 747,
+      "data_sorteio": "2006-03-18",
+      "dezenas": [
+        "02",
+        "03",
+        "12",
+        "21",
+        "23",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 748,
+      "data_sorteio": "2006-03-22",
+      "dezenas": [
+        "01",
+        "02",
+        "07",
+        "19",
+        "35",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 749,
+      "data_sorteio": "2006-03-25",
+      "dezenas": [
+        "04",
+        "24",
+        "47",
+        "48",
+        "50",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 750,
+      "data_sorteio": "2006-03-29",
+      "dezenas": [
+        "10",
+        "17",
+        "33",
+        "42",
+        "54",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 751,
+      "data_sorteio": "2006-04-01",
+      "dezenas": [
+        "04",
+        "07",
+        "20",
+        "25",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 752,
+      "data_sorteio": "2006-04-05",
+      "dezenas": [
+        "04",
+        "23",
+        "24",
+        "25",
+        "29",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 753,
+      "data_sorteio": "2006-04-08",
+      "dezenas": [
+        "02",
+        "07",
+        "22",
+        "35",
+        "43",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 754,
+      "data_sorteio": "2006-04-12",
+      "dezenas": [
+        "03",
+        "04",
+        "13",
+        "34",
+        "42",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 755,
+      "data_sorteio": "2006-04-15",
+      "dezenas": [
+        "04",
+        "12",
+        "30",
+        "47",
+        "49",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 756,
+      "data_sorteio": "2006-04-19",
+      "dezenas": [
+        "05",
+        "27",
+        "37",
+        "38",
+        "41",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 757,
+      "data_sorteio": "2006-04-22",
+      "dezenas": [
+        "12",
+        "17",
+        "18",
+        "30",
+        "32",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 758,
+      "data_sorteio": "2006-04-26",
+      "dezenas": [
+        "01",
+        "23",
+        "36",
+        "43",
+        "47",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 759,
+      "data_sorteio": "2006-04-29",
+      "dezenas": [
+        "30",
+        "31",
+        "39",
+        "45",
+        "48",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 760,
+      "data_sorteio": "2006-05-03",
+      "dezenas": [
+        "12",
+        "17",
+        "44",
+        "45",
+        "46",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 761,
+      "data_sorteio": "2006-05-06",
+      "dezenas": [
+        "13",
+        "17",
+        "27",
+        "29",
+        "40",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 762,
+      "data_sorteio": "2006-05-10",
+      "dezenas": [
+        "09",
+        "12",
+        "21",
+        "37",
+        "39",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 763,
+      "data_sorteio": "2006-05-13",
+      "dezenas": [
+        "01",
+        "09",
+        "26",
+        "40",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 764,
+      "data_sorteio": "2006-05-18",
+      "dezenas": [
+        "03",
+        "07",
+        "45",
+        "47",
+        "53",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 765,
+      "data_sorteio": "2006-05-21",
+      "dezenas": [
+        "03",
+        "10",
+        "16",
+        "30",
+        "37",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 766,
+      "data_sorteio": "2006-05-24",
+      "dezenas": [
+        "01",
+        "19",
+        "24",
+        "42",
+        "50",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 767,
+      "data_sorteio": "2006-05-27",
+      "dezenas": [
+        "15",
+        "22",
+        "32",
+        "38",
+        "50",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 768,
+      "data_sorteio": "2006-05-31",
+      "dezenas": [
+        "04",
+        "08",
+        "30",
+        "33",
+        "37",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 769,

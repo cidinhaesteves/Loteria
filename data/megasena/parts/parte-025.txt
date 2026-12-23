@@ -1,0 +1,1000 @@
+      "concurso": 1846,
+      "data_sorteio": "2016-08-11",
+      "dezenas": [
+        "06",
+        "24",
+        "26",
+        "30",
+        "34",
+        "49"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1847,
+      "data_sorteio": "2016-08-13",
+      "dezenas": [
+        "01",
+        "06",
+        "45",
+        "49",
+        "50",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1848,
+      "data_sorteio": "2016-08-17",
+      "dezenas": [
+        "09",
+        "40",
+        "41",
+        "50",
+        "55",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1849,
+      "data_sorteio": "2016-08-20",
+      "dezenas": [
+        "03",
+        "05",
+        "11",
+        "27",
+        "35",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1850,
+      "data_sorteio": "2016-08-24",
+      "dezenas": [
+        "23",
+        "24",
+        "32",
+        "38",
+        "40",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1851,
+      "data_sorteio": "2016-08-27",
+      "dezenas": [
+        "08",
+        "18",
+        "21",
+        "22",
+        "35",
+        "37"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1852,
+      "data_sorteio": "2016-08-31",
+      "dezenas": [
+        "13",
+        "17",
+        "29",
+        "45",
+        "49",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1853,
+      "data_sorteio": "2016-09-03",
+      "dezenas": [
+        "01",
+        "02",
+        "34",
+        "39",
+        "41",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1854,
+      "data_sorteio": "2016-09-08",
+      "dezenas": [
+        "25",
+        "30",
+        "31",
+        "34",
+        "43",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1855,
+      "data_sorteio": "2016-09-10",
+      "dezenas": [
+        "06",
+        "10",
+        "15",
+        "24",
+        "38",
+        "39"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1856,
+      "data_sorteio": "2016-09-14",
+      "dezenas": [
+        "02",
+        "09",
+        "14",
+        "22",
+        "32",
+        "37"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1857,
+      "data_sorteio": "2016-09-17",
+      "dezenas": [
+        "13",
+        "23",
+        "25",
+        "35",
+        "52",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1858,
+      "data_sorteio": "2016-09-20",
+      "dezenas": [
+        "22",
+        "28",
+        "30",
+        "33",
+        "55",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1859,
+      "data_sorteio": "2016-09-22",
+      "dezenas": [
+        "01",
+        "13",
+        "14",
+        "21",
+        "26",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1860,
+      "data_sorteio": "2016-09-24",
+      "dezenas": [
+        "10",
+        "30",
+        "36",
+        "40",
+        "44",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1861,
+      "data_sorteio": "2016-09-28",
+      "dezenas": [
+        "02",
+        "04",
+        "09",
+        "35",
+        "45",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1862,
+      "data_sorteio": "2016-10-01",
+      "dezenas": [
+        "02",
+        "08",
+        "35",
+        "42",
+        "49",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1863,
+      "data_sorteio": "2016-10-05",
+      "dezenas": [
+        "16",
+        "23",
+        "45",
+        "56",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1864,
+      "data_sorteio": "2016-10-08",
+      "dezenas": [
+        "04",
+        "05",
+        "14",
+        "37",
+        "40",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1865,
+      "data_sorteio": "2016-10-13",
+      "dezenas": [
+        "01",
+        "05",
+        "31",
+        "32",
+        "37",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1866,
+      "data_sorteio": "2016-10-15",
+      "dezenas": [
+        "14",
+        "17",
+        "36",
+        "38",
+        "44",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1867,
+      "data_sorteio": "2016-10-18",
+      "dezenas": [
+        "03",
+        "10",
+        "17",
+        "21",
+        "22",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1868,
+      "data_sorteio": "2016-10-20",
+      "dezenas": [
+        "01",
+        "05",
+        "23",
+        "25",
+        "28",
+        "31"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1869,
+      "data_sorteio": "2016-10-22",
+      "dezenas": [
+        "11",
+        "23",
+        "24",
+        "26",
+        "40",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1870,
+      "data_sorteio": "2016-10-26",
+      "dezenas": [
+        "18",
+        "20",
+        "30",
+        "32",
+        "33",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1871,
+      "data_sorteio": "2016-10-29",
+      "dezenas": [
+        "03",
+        "11",
+        "17",
+        "33",
+        "52",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1872,
+      "data_sorteio": "2016-11-03",
+      "dezenas": [
+        "11",
+        "13",
+        "25",
+        "39",
+        "46",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1873,
+      "data_sorteio": "2016-11-05",
+      "dezenas": [
+        "05",
+        "25",
+        "28",
+        "41",
+        "53",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1874,
+      "data_sorteio": "2016-11-08",
+      "dezenas": [
+        "10",
+        "28",
+        "37",
+        "43",
+        "44",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1875,
+      "data_sorteio": "2016-11-10",
+      "dezenas": [
+        "01",
+        "45",
+        "47",
+        "52",
+        "53",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1876,
+      "data_sorteio": "2016-11-12",
+      "dezenas": [
+        "07",
+        "18",
+        "39",
+        "41",
+        "44",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1877,
+      "data_sorteio": "2016-11-16",
+      "dezenas": [
+        "13",
+        "16",
+        "23",
+        "24",
+        "32",
+        "35"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1878,
+      "data_sorteio": "2016-11-19",
+      "dezenas": [
+        "12",
+        "16",
+        "26",
+        "40",
+        "56",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1879,
+      "data_sorteio": "2016-11-23",
+      "dezenas": [
+        "05",
+        "10",
+        "20",
+        "57",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1880,
+      "data_sorteio": "2016-11-26",
+      "dezenas": [
+        "05",
+        "16",
+        "19",
+        "37",
+        "51",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1881,
+      "data_sorteio": "2016-11-30",
+      "dezenas": [
+        "03",
+        "10",
+        "30",
+        "44",
+        "53",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1882,
+      "data_sorteio": "2016-12-03",
+      "dezenas": [
+        "09",
+        "10",
+        "19",
+        "35",
+        "37",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1883,
+      "data_sorteio": "2016-12-07",
+      "dezenas": [
+        "16",
+        "27",
+        "28",
+        "47",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1884,
+      "data_sorteio": "2016-12-10",
+      "dezenas": [
+        "01",
+        "04",
+        "23",
+        "32",
+        "38",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1885,
+      "data_sorteio": "2016-12-14",
+      "dezenas": [
+        "07",
+        "14",
+        "18",
+        "23",
+        "32",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1886,
+      "data_sorteio": "2016-12-17",
+      "dezenas": [
+        "03",
+        "07",
+        "15",
+        "40",
+        "45",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1887,
+      "data_sorteio": "2016-12-20",
+      "dezenas": [
+        "11",
+        "23",
+        "34",
+        "41",
+        "46",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1888,
+      "data_sorteio": "2016-12-22",
+      "dezenas": [
+        "01",
+        "10",
+        "17",
+        "18",
+        "45",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1889,
+      "data_sorteio": "2016-12-24",
+      "dezenas": [
+        "16",
+        "23",
+        "25",
+        "28",
+        "30",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1890,
+      "data_sorteio": "2016-12-31",
+      "dezenas": [
+        "05",
+        "11",
+        "22",
+        "24",
+        "51",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1891,
+      "data_sorteio": "2017-01-04",
+      "dezenas": [
+        "01",
+        "03",
+        "19",
+        "23",
+        "47",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1892,
+      "data_sorteio": "2017-01-07",
+      "dezenas": [
+        "06",
+        "17",
+        "22",
+        "30",
+        "37",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1893,
+      "data_sorteio": "2017-01-11",
+      "dezenas": [
+        "16",
+        "17",
+        "19",
+        "28",
+        "45",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1894,
+      "data_sorteio": "2017-01-14",
+      "dezenas": [
+        "21",
+        "31",
+        "35",
+        "53",
+        "54",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1895,
+      "data_sorteio": "2017-01-18",
+      "dezenas": [
+        "02",
+        "03",
+        "05",
+        "10",
+        "15",
+        "34"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1896,
+      "data_sorteio": "2017-01-21",
+      "dezenas": [
+        "03",
+        "06",
+        "14",
+        "15",
+        "21",
+        "25"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1897,
+      "data_sorteio": "2017-01-25",
+      "dezenas": [
+        "09",
+        "22",
+        "25",
+        "47",
+        "52",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1898,
+      "data_sorteio": "2017-01-28",
+      "dezenas": [
+        "12",
+        "34",
+        "45",
+        "53",
+        "55",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1899,
+      "data_sorteio": "2017-02-01",
+      "dezenas": [
+        "20",
+        "23",
+        "35",
+        "36",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1900,
+      "data_sorteio": "2017-02-04",
+      "dezenas": [
+        "08",
+        "11",
+        "27",
+        "28",
+        "43",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1901,
+      "data_sorteio": "2017-02-08",
+      "dezenas": [
+        "11",
+        "12",
+        "26",
+        "30",
+        "37",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1902,
+      "data_sorteio": "2017-02-11",
+      "dezenas": [
+        "02",
+        "07",
+        "09",
+        "18",
+        "21",
+        "25"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1903,
+      "data_sorteio": "2017-02-15",
+      "dezenas": [
+        "09",
+        "10",
+        "15",
+        "28",
+        "43",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1904,
+      "data_sorteio": "2017-02-18",
+      "dezenas": [
+        "12",
+        "15",
+        "18",
+        "21",
+        "51",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1905,
+      "data_sorteio": "2017-02-21",
+      "dezenas": [
+        "29",
+        "35",
+        "43",
+        "54",
+        "56",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1906,
+      "data_sorteio": "2017-02-23",
+      "dezenas": [
+        "06",
+        "27",
+        "33",
+        "39",
+        "40",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1907,
+      "data_sorteio": "2017-02-25",
+      "dezenas": [
+        "03",
+        "25",
+        "35",
+        "38",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1908,
+      "data_sorteio": "2017-03-01",
+      "dezenas": [
+        "04",
+        "10",
+        "13",
+        "23",
+        "27",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1909,
+      "data_sorteio": "2017-03-04",
+      "dezenas": [
+        "11",
+        "40",
+        "43",
+        "45",
+        "47",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1910,
+      "data_sorteio": "2017-03-08",
+      "dezenas": [
+        "06",
+        "09",
+        "15",
+        "22",
+        "39",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1911,
+      "data_sorteio": "2017-03-11",
+      "dezenas": [
+        "16",
+        "18",
+        "23",
+        "30",
+        "32",
+        "33"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1912,
+      "data_sorteio": "2017-03-15",
+      "dezenas": [
+        "10",
+        "13",
+        "33",
+        "35",
+        "36",
+        "42"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1913,
+      "data_sorteio": "2017-03-18",
+      "dezenas": [
+        "04",
+        "14",
+        "17",
+        "43",
+        "52",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1914,
+      "data_sorteio": "2017-03-22",
+      "dezenas": [
+        "16",
+        "29",
+        "33",
+        "39",
+        "42",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1915,
+      "data_sorteio": "2017-03-25",
+      "dezenas": [
+        "02",
+        "20",
+        "21",
+        "33",
+        "48",
+        "57"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1916,
+      "data_sorteio": "2017-03-29",
+      "dezenas": [
+        "03",
+        "09",
+        "18",
+        "23",
+        "50",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1917,
+      "data_sorteio": "2017-04-01",
+      "dezenas": [
+        "04",
+        "21",
+        "25",
+        "33",
+        "36",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1918,
+      "data_sorteio": "2017-04-05",
+      "dezenas": [
+        "16",
+        "17",
+        "20",
+        "22",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1919,
+      "data_sorteio": "2017-04-08",
+      "dezenas": [
+        "11",
+        "28",
+        "37",
+        "45",
+        "54",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1920,
+      "data_sorteio": "2017-04-12",
+      "dezenas": [
+        "25",
+        "31",
+        "33",
+        "39",
+        "43",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1921,
+      "data_sorteio": "2017-04-15",
+      "dezenas": [
+        "10",
+        "15",
+        "16",
+        "19",
+        "28",
+        "35"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 1922,
+      "data_sorteio": "2017-04-19",
+      "dezenas": [
+        "20",
+        "22",
+        "36",
+        "38",
+        "41",
+        "43"
+      ]
+    },
+    {

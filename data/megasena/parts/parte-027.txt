@@ -1,0 +1,1000 @@
+    {
+      "modalidade": "megasena",
+      "concurso": 2000,
+      "data_sorteio": "2017-12-31",
+      "dezenas": [
+        "03",
+        "06",
+        "10",
+        "17",
+        "34",
+        "37"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2001,
+      "data_sorteio": "2018-01-03",
+      "dezenas": [
+        "20",
+        "22",
+        "36",
+        "42",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2002,
+      "data_sorteio": "2018-01-06",
+      "dezenas": [
+        "04",
+        "28",
+        "30",
+        "38",
+        "46",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2003,
+      "data_sorteio": "2018-01-10",
+      "dezenas": [
+        "28",
+        "34",
+        "40",
+        "43",
+        "50",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2004,
+      "data_sorteio": "2018-01-13",
+      "dezenas": [
+        "01",
+        "05",
+        "14",
+        "23",
+        "35",
+        "45"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2005,
+      "data_sorteio": "2018-01-17",
+      "dezenas": [
+        "11",
+        "19",
+        "22",
+        "33",
+        "34",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2006,
+      "data_sorteio": "2018-01-20",
+      "dezenas": [
+        "01",
+        "09",
+        "14",
+        "20",
+        "25",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2007,
+      "data_sorteio": "2018-01-24",
+      "dezenas": [
+        "04",
+        "14",
+        "39",
+        "41",
+        "54",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2008,
+      "data_sorteio": "2018-01-27",
+      "dezenas": [
+        "22",
+        "27",
+        "33",
+        "42",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2009,
+      "data_sorteio": "2018-01-31",
+      "dezenas": [
+        "01",
+        "37",
+        "44",
+        "46",
+        "48",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2010,
+      "data_sorteio": "2018-02-03",
+      "dezenas": [
+        "08",
+        "10",
+        "18",
+        "34",
+        "39",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2011,
+      "data_sorteio": "2018-02-06",
+      "dezenas": [
+        "02",
+        "28",
+        "32",
+        "35",
+        "54",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2012,
+      "data_sorteio": "2018-02-08",
+      "dezenas": [
+        "08",
+        "11",
+        "27",
+        "35",
+        "36",
+        "51"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2013,
+      "data_sorteio": "2018-02-10",
+      "dezenas": [
+        "06",
+        "23",
+        "30",
+        "36",
+        "53",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2014,
+      "data_sorteio": "2018-02-14",
+      "dezenas": [
+        "16",
+        "32",
+        "40",
+        "46",
+        "53",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2015,
+      "data_sorteio": "2018-02-17",
+      "dezenas": [
+        "17",
+        "18",
+        "27",
+        "32",
+        "39",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2016,
+      "data_sorteio": "2018-02-21",
+      "dezenas": [
+        "04",
+        "11",
+        "17",
+        "18",
+        "21",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2017,
+      "data_sorteio": "2018-02-24",
+      "dezenas": [
+        "02",
+        "10",
+        "11",
+        "24",
+        "38",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2018,
+      "data_sorteio": "2018-02-28",
+      "dezenas": [
+        "11",
+        "22",
+        "25",
+        "27",
+        "55",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2019,
+      "data_sorteio": "2018-03-03",
+      "dezenas": [
+        "23",
+        "41",
+        "46",
+        "52",
+        "54",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2020,
+      "data_sorteio": "2018-03-07",
+      "dezenas": [
+        "02",
+        "36",
+        "46",
+        "48",
+        "57",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2021,
+      "data_sorteio": "2018-03-10",
+      "dezenas": [
+        "07",
+        "14",
+        "32",
+        "37",
+        "40",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2022,
+      "data_sorteio": "2018-03-14",
+      "dezenas": [
+        "04",
+        "28",
+        "45",
+        "48",
+        "52",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2023,
+      "data_sorteio": "2018-03-17",
+      "dezenas": [
+        "01",
+        "06",
+        "07",
+        "08",
+        "23",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2024,
+      "data_sorteio": "2018-03-21",
+      "dezenas": [
+        "16",
+        "20",
+        "23",
+        "29",
+        "35",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2025,
+      "data_sorteio": "2018-03-24",
+      "dezenas": [
+        "04",
+        "24",
+        "46",
+        "52",
+        "55",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2026,
+      "data_sorteio": "2018-03-28",
+      "dezenas": [
+        "10",
+        "23",
+        "31",
+        "33",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2027,
+      "data_sorteio": "2018-03-31",
+      "dezenas": [
+        "11",
+        "15",
+        "29",
+        "37",
+        "39",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2028,
+      "data_sorteio": "2018-04-04",
+      "dezenas": [
+        "07",
+        "11",
+        "24",
+        "36",
+        "42",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2029,
+      "data_sorteio": "2018-04-07",
+      "dezenas": [
+        "06",
+        "15",
+        "18",
+        "33",
+        "37",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2030,
+      "data_sorteio": "2018-04-11",
+      "dezenas": [
+        "04",
+        "27",
+        "38",
+        "40",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2031,
+      "data_sorteio": "2018-04-14",
+      "dezenas": [
+        "18",
+        "23",
+        "37",
+        "39",
+        "50",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2032,
+      "data_sorteio": "2018-04-17",
+      "dezenas": [
+        "06",
+        "14",
+        "19",
+        "20",
+        "39",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2033,
+      "data_sorteio": "2018-04-20",
+      "dezenas": [
+        "10",
+        "18",
+        "33",
+        "38",
+        "40",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2034,
+      "data_sorteio": "2018-04-25",
+      "dezenas": [
+        "06",
+        "07",
+        "13",
+        "17",
+        "22",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2035,
+      "data_sorteio": "2018-04-28",
+      "dezenas": [
+        "30",
+        "35",
+        "36",
+        "38",
+        "49",
+        "52"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2036,
+      "data_sorteio": "2018-05-02",
+      "dezenas": [
+        "07",
+        "08",
+        "19",
+        "23",
+        "27",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2037,
+      "data_sorteio": "2018-05-05",
+      "dezenas": [
+        "14",
+        "16",
+        "23",
+        "30",
+        "45",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2038,
+      "data_sorteio": "2018-05-08",
+      "dezenas": [
+        "06",
+        "25",
+        "26",
+        "35",
+        "38",
+        "40"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2039,
+      "data_sorteio": "2018-05-10",
+      "dezenas": [
+        "06",
+        "12",
+        "22",
+        "28",
+        "31",
+        "44"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2040,
+      "data_sorteio": "2018-05-12",
+      "dezenas": [
+        "06",
+        "09",
+        "41",
+        "54",
+        "56",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2041,
+      "data_sorteio": "2018-05-16",
+      "dezenas": [
+        "10",
+        "12",
+        "22",
+        "25",
+        "42",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2042,
+      "data_sorteio": "2018-05-19",
+      "dezenas": [
+        "14",
+        "22",
+        "29",
+        "32",
+        "33",
+        "35"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2043,
+      "data_sorteio": "2018-05-23",
+      "dezenas": [
+        "21",
+        "38",
+        "53",
+        "56",
+        "57",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2044,
+      "data_sorteio": "2018-05-26",
+      "dezenas": [
+        "07",
+        "14",
+        "47",
+        "54",
+        "56",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2045,
+      "data_sorteio": "2018-05-30",
+      "dezenas": [
+        "15",
+        "25",
+        "27",
+        "45",
+        "46",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2046,
+      "data_sorteio": "2018-06-02",
+      "dezenas": [
+        "03",
+        "06",
+        "11",
+        "27",
+        "28",
+        "46"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2047,
+      "data_sorteio": "2018-06-06",
+      "dezenas": [
+        "01",
+        "18",
+        "19",
+        "29",
+        "44",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2048,
+      "data_sorteio": "2018-06-09",
+      "dezenas": [
+        "10",
+        "19",
+        "26",
+        "35",
+        "38",
+        "39"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2049,
+      "data_sorteio": "2018-06-13",
+      "dezenas": [
+        "10",
+        "19",
+        "27",
+        "31",
+        "51",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2050,
+      "data_sorteio": "2018-06-16",
+      "dezenas": [
+        "08",
+        "31",
+        "32",
+        "33",
+        "38",
+        "50"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2051,
+      "data_sorteio": "2018-06-20",
+      "dezenas": [
+        "01",
+        "05",
+        "06",
+        "37",
+        "44",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2052,
+      "data_sorteio": "2018-06-23",
+      "dezenas": [
+        "50",
+        "51",
+        "56",
+        "57",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2053,
+      "data_sorteio": "2018-06-27",
+      "dezenas": [
+        "12",
+        "22",
+        "27",
+        "37",
+        "40",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2054,
+      "data_sorteio": "2018-06-30",
+      "dezenas": [
+        "04",
+        "07",
+        "12",
+        "22",
+        "26",
+        "39"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2055,
+      "data_sorteio": "2018-07-03",
+      "dezenas": [
+        "06",
+        "25",
+        "35",
+        "43",
+        "46",
+        "53"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2056,
+      "data_sorteio": "2018-07-05",
+      "dezenas": [
+        "18",
+        "22",
+        "29",
+        "34",
+        "36",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2057,
+      "data_sorteio": "2018-07-07",
+      "dezenas": [
+        "10",
+        "13",
+        "20",
+        "37",
+        "38",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2058,
+      "data_sorteio": "2018-07-11",
+      "dezenas": [
+        "04",
+        "19",
+        "23",
+        "29",
+        "56",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2059,
+      "data_sorteio": "2018-07-14",
+      "dezenas": [
+        "04",
+        "05",
+        "36",
+        "40",
+        "44",
+        "56"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2060,
+      "data_sorteio": "2018-07-18",
+      "dezenas": [
+        "08",
+        "09",
+        "11",
+        "25",
+        "39",
+        "41"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2061,
+      "data_sorteio": "2018-07-21",
+      "dezenas": [
+        "33",
+        "36",
+        "40",
+        "44",
+        "45",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2062,
+      "data_sorteio": "2018-07-25",
+      "dezenas": [
+        "08",
+        "10",
+        "15",
+        "23",
+        "25",
+        "34"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2063,
+      "data_sorteio": "2018-07-28",
+      "dezenas": [
+        "06",
+        "10",
+        "19",
+        "24",
+        "25",
+        "29"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2064,
+      "data_sorteio": "2018-08-01",
+      "dezenas": [
+        "10",
+        "14",
+        "36",
+        "53",
+        "55",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2065,
+      "data_sorteio": "2018-08-04",
+      "dezenas": [
+        "04",
+        "11",
+        "20",
+        "30",
+        "37",
+        "43"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2066,
+      "data_sorteio": "2018-08-08",
+      "dezenas": [
+        "06",
+        "25",
+        "27",
+        "35",
+        "45",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2067,
+      "data_sorteio": "2018-08-11",
+      "dezenas": [
+        "02",
+        "11",
+        "13",
+        "26",
+        "32",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2068,
+      "data_sorteio": "2018-08-14",
+      "dezenas": [
+        "03",
+        "05",
+        "09",
+        "40",
+        "42",
+        "47"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2069,
+      "data_sorteio": "2018-08-16",
+      "dezenas": [
+        "03",
+        "17",
+        "34",
+        "35",
+        "40",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2070,
+      "data_sorteio": "2018-08-18",
+      "dezenas": [
+        "05",
+        "26",
+        "27",
+        "34",
+        "42",
+        "48"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2071,
+      "data_sorteio": "2018-08-22",
+      "dezenas": [
+        "24",
+        "33",
+        "34",
+        "35",
+        "46",
+        "60"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2072,
+      "data_sorteio": "2018-08-25",
+      "dezenas": [
+        "10",
+        "12",
+        "13",
+        "20",
+        "22",
+        "54"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2073,
+      "data_sorteio": "2018-08-29",
+      "dezenas": [
+        "12",
+        "15",
+        "18",
+        "30",
+        "52",
+        "55"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2074,
+      "data_sorteio": "2018-09-01",
+      "dezenas": [
+        "08",
+        "18",
+        "23",
+        "37",
+        "42",
+        "58"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2075,
+      "data_sorteio": "2018-09-05",
+      "dezenas": [
+        "07",
+        "09",
+        "23",
+        "33",
+        "57",
+        "59"
+      ]
+    },
+    {
+      "modalidade": "megasena",
+      "concurso": 2076,
+      "data_sorteio": "2018-09-08",
+      "dezenas": [
+        "05",
+        "06",
+        "12",
+        "15",
+        "22",
+        "43"
+      ]
