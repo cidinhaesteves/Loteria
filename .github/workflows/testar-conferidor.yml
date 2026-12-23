@@ -1,0 +1,23 @@
+name: Testar motor Mega-Sena
+
+on:
+  push:
+    paths:
+      - "assets/megasena-conferidor.js"
+      - "scripts/testar_conferidor_megasena.mjs"
+      - "package.json"
+      - ".github/workflows/testar-conferidor.yml"
+  workflow_dispatch:
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Executar testes
+        run: npm run test:megasena
