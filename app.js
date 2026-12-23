@@ -21,7 +21,7 @@ let scanFrame=null;
 
 function loadBets(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]")}catch{return []}}
 function saveBets(items){localStorage.setItem(STORAGE_KEY,JSON.stringify(items))}
-function parseNumbers(value){return String(value).split(/[\\s,;.-]+/).filter(Boolean).map(v=>Number(v))}
+function parseNumbers(value){return String(value).split(/[\s,;.-]+/).filter(Boolean).map(v=>Number(v))}
 function makeElement(tag,className,text){const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el}
 function render(){
   const bets=loadBets();count.textContent=String(bets.length);
