@@ -1,49 +1,31 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#123b2a">
-  <meta name="description" content="Confere Loterias: organize apostas e confira resultados.">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b2a"><meta name="description" content="Confere Loterias: organize apostas e confira resultados.">
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
   <title>Confere Loterias</title>
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand"><img src="./assets/icon.svg" alt="" width="42" height="42"><div><strong>CONFERE LOTERIAS</strong><small>Organize suas apostas com praticidade</small></div></div>
-    <span class="version">V1.0 • Inicial</span>
-  </header>
+  <header class="topbar"><div class="brand"><img src="./assets/icon.svg" alt="" width="42" height="42"><div><strong>CONFERE LOTERIAS</strong><small>Organize suas apostas com praticidade</small></div></div><span class="version">V1.1 • Mega-Sena</span></header>
   <main class="container">
-    <section class="hero">
-      <div><p class="eyebrow">SEU CONFERIDOR DE APOSTAS</p><h1>Suas apostas, organizadas em um só lugar.</h1><p>Cadastre seus jogos agora. A consulta automática aos resultados oficiais e a conferência completa serão integradas nas próximas etapas.</p></div>
-      <div class="hero-mark" aria-hidden="true">✓</div>
-    </section>
-    <section class="notice" role="status"><strong>Versão inicial:</strong> os jogos ficam salvos neste dispositivo. Ainda não há consulta automática ao histórico oficial da CAIXA; nenhum resultado ou prêmio será presumido.</section>
+    <section class="hero"><div><p class="eyebrow">SEU CONFERIDOR DE APOSTAS</p><h1>Suas apostas, organizadas em um só lugar.</h1><p>Cadastre seus jogos e confira as apostas da Mega-Sena com o histórico carregado no aplicativo.</p></div><div class="hero-mark" aria-hidden="true">✓</div></section>
+    <section class="notice" role="status"><strong>Importante:</strong> os jogos ficam salvos neste dispositivo. A conferência da Mega-Sena compara as dezenas com o histórico importado; não substitui a validação do recibo nem a confirmação oficial de prêmio pela CAIXA.</section>
     <section class="panel">
       <div class="section-heading"><div><p class="eyebrow">NOVA APOSTA</p><h2>Cadastrar jogo</h2></div><span class="step">01</span></div>
-      <form id="bet-form">
-        <div class="form-grid">
-          <label>Modalidade<select id="modality" required>
-            <option value="">Selecione</option>
-            <option>Mega-Sena</option><option>Lotofácil</option><option>Quina</option><option>Lotomania</option><option>Dupla Sena</option><option>Timemania</option><option>Dia de Sorte</option><option>+Milionária</option><option>Super Sete</option><option>Loteca</option><option>Loteria Federal</option>
-          </select></label>
-          <label>Concurso (opcional)<input id="contest" inputmode="numeric" placeholder="Ex.: 2900"></label>
-          <label class="wide">Dezenas / números / seleção<input id="numbers" required placeholder="Ex.: 04 12 23 35 48 59"><small id="number-help">Separe os números por espaço, vírgula ou hífen.</small></label>
-          <label>Identificação (opcional)<input id="label" placeholder="Ex.: Bolão de sábado"></label>
-        </div>
-        <div class="actions"><button class="primary" type="submit">Salvar aposta</button><button class="secondary" type="button" id="scan-button">Ler QR Code</button><input id="qr-input" class="visually-hidden" type="file" accept="image/*" capture="environment"></div>
-        <p class="small muted" id="scan-status" aria-live="polite">A leitura depende do suporte do navegador e da qualidade do QR Code. O conteúdo será mostrado para conferência antes de qualquer uso.</p>
-      </form>
+      <form id="bet-form"><div class="form-grid">
+        <label>Modalidade<select id="modality" required><option value="">Selecione</option><option>Mega-Sena</option><option>Lotofácil</option><option>Quina</option><option>Lotomania</option><option>Dupla Sena</option><option>Timemania</option><option>Dia de Sorte</option><option>+Milionária</option><option>Super Sete</option><option>Loteca</option><option>Loteria Federal</option></select></label>
+        <label>Concurso (opcional)<input id="contest" inputmode="numeric" placeholder="Ex.: 3100"></label>
+        <label class="wide">Dezenas / números / seleção<input id="numbers" required placeholder="Ex.: 04 12 23 35 48 59"><small>Para Mega-Sena, informe seis dezenas distintas de 01 a 60.</small></label>
+        <label>Identificação (opcional)<input id="label" placeholder="Ex.: Bolão de sábado"></label>
+      </div>
+      <div class="actions"><button class="primary" type="submit">Salvar aposta</button><button class="secondary" type="button" id="scan-button">Ler QR Code</button><input id="qr-input" class="visually-hidden" type="file" accept="image/*" capture="environment"></div>
+      <p class="small muted" id="scan-status" aria-live="polite">A leitura depende do suporte do navegador. O conteúdo do QR ainda precisa ser conferido antes de qualquer uso.</p></form>
     </section>
-    <section class="panel">
-      <div class="section-heading"><div><p class="eyebrow">SEU HISTÓRICO</p><h2>Apostas cadastradas <span id="bet-count" class="count">0</span></h2></div><button class="text-button" id="export-button" type="button">Exportar dados</button></div>
-      <div id="bets-list" class="bets-list"><div class="empty">Você ainda não cadastrou apostas.</div></div>
-    </section>
-    <section class="panel roadmap"><p class="eyebrow">PRÓXIMAS ETAPAS</p><h2>O que vamos desenvolver</h2><ol><li>Base histórica de resultados oficiais, por modalidade.</li><li>Regras completas de premiação e validação de cada jogo.</li><li>Leitura e interpretação dos QR Codes dos recibos CAIXA.</li><li>Testes com concursos conhecidos antes de liberar a conferência.</li></ol></section>
+    <section class="panel"><div class="section-heading"><div><p class="eyebrow">SEU HISTÓRICO</p><h2>Apostas cadastradas <span id="bet-count" class="count">0</span></h2></div><button class="text-button" id="export-button" type="button">Exportar dados</button></div><div id="bets-list" class="bets-list"><div class="empty">Você ainda não cadastrou apostas.</div></div></section>
+    <section class="panel roadmap"><p class="eyebrow">PRÓXIMAS ETAPAS</p><h2>O que vamos desenvolver</h2><ol><li>Conferência e atualização das demais modalidades.</li><li>Regras completas de premiação de cada jogo.</li><li>Leitura e interpretação dos QR Codes dos recibos CAIXA.</li><li>Testes com recibos reais e concursos conhecidos.</li></ol></section>
   </main>
-  <footer>Projeto independente. Não possui vínculo nem homologação da CAIXA. A conferência desta versão é apenas organizacional.</footer>
-  <script src="./app.js" defer></script>
+  <footer>Projeto independente. Não possui vínculo nem homologação da CAIXA.</footer>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>
