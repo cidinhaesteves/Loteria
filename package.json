@@ -1,0 +1,8 @@
+{
+  "name": "confere-loterias",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:megasena": "node scripts/testar_conferidor_megasena.mjs"
+  }
+}
