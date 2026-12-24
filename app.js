@@ -94,7 +94,7 @@ function findNumbersInObject(value){
 }
 function interpretQr(raw){
   const original=String(raw||"").trim();
-  const payload=original.replace(/^APOSTA\\s*/i,"").trim();
+  const payload=original.replace(/^APOSTA\s*/i,"").trim();
   let data=null;
   try{data=JSON.parse(payload)}catch{}
   if(!data||typeof data!=="object"||Array.isArray(data))return {numbers:null,contestStart:"",contestEnd:"",data:null,raw:original};
