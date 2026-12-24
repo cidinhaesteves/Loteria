@@ -13,6 +13,8 @@ const scanStatus=document.querySelector("#scan-status");
 const cameraPanel=document.querySelector("#qr-camera-panel");
 const video=document.querySelector("#qr-video");
 const readResult=document.querySelector("#qr-read-result");
+const ocrResult=document.querySelector("#ocr-result");
+let ocrWorkerPromise=null;
 let historicoMegaSenaPromise=null;
 let cameraStream=null;
 let scanning=false;
@@ -126,6 +128,57 @@ function showQrPayload(raw){
   if(card){const button=card.querySelector(".check-button");if(button)conferirCartela(bet,card,button)}
   scanStatus.textContent="Leitura concluída. A aposta foi salva sem digitação.";
 }
+
+function parseOcrReceipt(text){
+  const lines=String(text||"").split(/\\r?\\n/).map(s=>s.trim()).filter(Boolean);
+  const joined=lines.join(" ");
+  const contestMatch=joined.match(/(?:concurso|con\.?)\\s*[:#-]?\\s*(\\d{3,6})/i);
+  const dateMatch=joined.match(/\\b(\\d{2}[\\/.-]\\d{2}[\\/.-]\\d{4})\\b/);
+  const moneyMatches=[...joined.matchAll(/R\\$\\s?\\d+[,.]\\d{2}/g)].map(m=>m[0]);
+  const candidates=[];
+  for(const line of lines){
+    const nums=(line.match(/\\b\\d{1,2}\\b/g)||[]).map(Number).filter(n=>n>=1&&n<=60);
+    if(nums.length>=6){
+      for(let i=0;i+5<nums.length;i+=6){
+        const group=nums.slice(i,i+6);
+        if(new Set(group).size===6)candidates.push(group.sort((a,b)=>a-b));
+      }
+    }
+  }
+  const unique=[...new Map(candidates.map(a=>[a.join(","),a])).values()];
+  return {contest:contestMatch?.[1]||"",date:dateMatch?.[1]||"",values:moneyMatches,games:unique,lines};
+}
+async function getOcrWorker(){
+  if(!window.Tesseract)throw new Error("Biblioteca OCR ainda não carregou. Verifique a conexão e atualize a página.");
+  if(!ocrWorkerPromise)ocrWorkerPromise=window.Tesseract.createWorker("por",1,{logger:m=>{if(m.status==="recognizing text")scanStatus.textContent="Reconhecendo o recibo: "+Math.round((m.progress||0)*100)+"%";}});
+  return ocrWorkerPromise;
+}
+async function readReceiptFromCamera(){
+  if(!cameraStream||video.readyState<HTMLMediaElement.HAVE_CURRENT_DATA){scanStatus.textContent="Abra a câmera primeiro e enquadre o recibo inteiro.";return}
+  const button=document.querySelector("#ocr-button");button.disabled=true;
+  ocrResult.hidden=false;ocrResult.replaceChildren(makeElement("strong","","Processando imagem localmente..."));
+  try{
+    const canvas=document.createElement("canvas");
+    const maxWidth=1800,scale=Math.min(1,maxWidth/video.videoWidth);
+    canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);
+    const ctx=canvas.getContext("2d",{willReadFrequently:true});ctx.drawImage(video,0,0,canvas.width,canvas.height);
+    const worker=await getOcrWorker();const result=await worker.recognize(canvas);
+    const parsed=parseOcrReceipt(result.data.text||"");
+    ocrResult.replaceChildren();
+    ocrResult.append(makeElement("strong","","Leitura óptica concluída no aparelho"));
+    ocrResult.append(makeElement("p","","Concurso: "+(parsed.contest||"não identificado")));
+    ocrResult.append(makeElement("p","","Data reconhecida: "+(parsed.date||"não identificada")));
+    ocrResult.append(makeElement("p","","Valores reconhecidos: "+(parsed.values.join(", ")||"não identificados")));
+    ocrResult.append(makeElement("p","","Possíveis jogos identificados: "+parsed.games.length));
+    parsed.games.forEach((game,i)=>ocrResult.append(makeElement("p","", "Jogo "+(i+1)+": "+game.map(n=>String(n).padStart(2,"0")).join(" - "))));
+    if(!parsed.games.length)ocrResult.append(makeElement("p","muted","Não foi possível reconhecer com segurança uma linha completa de seis dezenas. A imagem não foi enviada para a internet."));
+    const details=makeElement("details");details.append(makeElement("summary","","Ver texto integral reconhecido"));
+    const output=makeElement("textarea","qr-payload");output.readOnly=true;output.value=result.data.text||"";details.append(output);ocrResult.append(details);
+    scanStatus.textContent="OCR concluído localmente. Confira os dados reconhecidos antes de usar o resultado.";
+  }catch(error){ocrResult.textContent="Não foi possível processar o recibo: "+error.message;scanStatus.textContent="Falha no OCR."}
+  finally{button.disabled=false}
+}
+
 async function scanLoop(){
   if(!scanning)return;
   try{
@@ -170,6 +223,7 @@ form.addEventListener("submit",event=>{
   const bets=loadBets();bets.unshift(bet);saveBets(bets);form.reset();render();scanStatus.textContent="Aposta salva neste dispositivo.";
 });
 document.querySelector("#scan-button").addEventListener("click",startCamera);
+document.querySelector("#ocr-button").addEventListener("click",readReceiptFromCamera);
 document.querySelector("#stop-scan-button").addEventListener("click",()=>{stopCamera();scanStatus.textContent="Leitor fechado."});
 qrInput.addEventListener("change",async()=>{
   const file=qrInput.files?.[0];if(!file)return;
