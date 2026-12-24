@@ -1,4 +1,4 @@
-const CACHE_NAME="confere-loterias-v4";
+const CACHE_NAME="confere-loterias-v5";
 const FILES=[
   "./",
   "./index.html",
