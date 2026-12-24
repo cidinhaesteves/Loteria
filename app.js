@@ -23,7 +23,7 @@ let lastScanAt=0;
 
 function loadBets(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]")}catch{return []}}
 function saveBets(items){localStorage.setItem(STORAGE_KEY,JSON.stringify(items))}
-function parseNumbers(value){return String(value).split(/[\\s,;.-]+/).filter(Boolean).map(v=>Number(v))}
+function parseNumbers(value){return String(value).split(/[\s,;.-]+/).filter(Boolean).map(v=>Number(v))}
 function makeElement(tag,className,text){const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el}
 function render(){
   const bets=loadBets();count.textContent=String(bets.length);
@@ -94,7 +94,7 @@ function findNumbersInObject(value){
 }
 function interpretQr(raw){
   let contestNumber=null;
-  const contestMatch=raw.match(/(?:concurso|conc\.?|contest)\\s*[:=#-]?\\s*(\\d{3,6})/i);
+  const contestMatch=raw.match(/(?:concurso|conc\.?|contest)\s*[:=#-]?\s*(\d{3,6})/i);
   if(contestMatch)contestNumber=contestMatch[1];
   let found=null;
   try{const parsed=JSON.parse(raw);found=findNumbersInObject(parsed);if(!contestNumber&&parsed&&typeof parsed==="object")contestNumber=parsed.concurso||parsed.contest||null}catch{}
@@ -106,7 +106,7 @@ function interpretQr(raw){
     if(!contestNumber)contestNumber=url.searchParams.get("concurso")||url.searchParams.get("contest");
   }catch{}
   if(!found){
-    const labeled=raw.match(/(?:dezenas|n[uú]meros|aposta|jogo)\\s*[:=]\\s*([0-9][0-9\\s,;.-]{7,})/i);
+    const labeled=raw.match(/(?:dezenas|n[uú]meros|aposta|jogo)\s*[:=]\s*([0-9][0-9\s,;.-]{7,})/i);
     if(labeled){const arr=labeled[1].trim().split(/[^0-9]+/).filter(Boolean);if(arr.length===6){try{found=normalizarDezenas(arr)}catch{}}}
   }
   return {numbers:found,contest:contestNumber?String(contestNumber):"",raw};
