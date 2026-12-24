@@ -210,7 +210,7 @@ async function scanLoop(){
         const w=video.videoWidth,h=video.videoHeight;
         if(w&&h){scanCanvas.width=w;scanCanvas.height=h;ctx.drawImage(video,0,0,w,h);const frame=ctx.getImageData(0,0,w,h);const code=window.jsQR(frame.data,w,h,{inversionAttempts:"attemptBoth"});if(code)raw=code.data}
       }
-      if(raw){stopCamera();showQrPayload(raw);return}
+      if(raw){scanning=false;if(scanFrame)cancelAnimationFrame(scanFrame);showQrPayload(raw);scanStatus.textContent="QR Code reconhecido. Mantendo a câmera ativa para ler o recibo inteiro...";setTimeout(()=>readReceiptFromCamera(),500);return}
     }
   }catch(error){scanStatus.textContent="Falha na leitura: "+error.message;stopCamera();return}
   if(scanning)scanFrame=requestAnimationFrame(scanLoop);
