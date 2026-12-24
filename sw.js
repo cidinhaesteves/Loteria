@@ -1,4 +1,4 @@
-const CACHE_NAME="confere-loterias-v3";
+const CACHE_NAME="confere-loterias-v4";
 const FILES=[
   "./",
   "./index.html",
@@ -6,6 +6,7 @@ const FILES=[
   "./app.js",
   "./manifest.webmanifest",
   "./assets/icon.svg",
+  "./assets/jsQR.js",
   "./assets/megasena-conferidor.js",
   "./data/megasena/manifest.json",
   "./data/megasena/parts/parte-001.txt",
