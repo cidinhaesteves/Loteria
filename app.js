@@ -171,6 +171,24 @@ async function readReceiptFromCamera(){
     ocrResult.append(makeElement("p","","Valores reconhecidos: "+(parsed.values.join(", ")||"não identificados")));
     ocrResult.append(makeElement("p","","Possíveis jogos identificados: "+parsed.games.length));
     parsed.games.forEach((game,i)=>ocrResult.append(makeElement("p","", "Jogo "+(i+1)+": "+game.map(n=>String(n).padStart(2,"0")).join(" - "))));
+    if(parsed.games.length){
+      const saved=loadBets();
+      const created=[];
+      parsed.games.forEach((game,i)=>{
+        const formatted=game.map(n=>String(n).padStart(2,"0")).join(" ");
+        const key="OCR:"+parsed.contest+":"+formatted;
+        if(!saved.some(b=>b.ocrKey===key)){
+          const bet={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+i),modality:"Mega-Sena",contest:parsed.contest,numbers:formatted,label:"Reconhecido por OCR local",origin:"ocr",ocrKey:key,createdAt:new Date().toISOString()};
+          saved.unshift(bet);created.push(bet);
+        }
+      });
+      if(created.length){saveBets(saved);render();}
+      created.forEach(bet=>{
+        const card=[...list.querySelectorAll(".bet")].find(el=>el.textContent.includes(bet.numbers));
+        const check=card?.querySelector(".check-button");if(card&&check)conferirCartela(bet,card,check);
+      });
+      if(created.length)ocrResult.append(makeElement("p","",created.length+" jogo(s) reconhecido(s) foram salvos e enviados para conferência matemática."));
+    }
     if(!parsed.games.length)ocrResult.append(makeElement("p","muted","Não foi possível reconhecer com segurança uma linha completa de seis dezenas. A imagem não foi enviada para a internet."));
     const details=makeElement("details");details.append(makeElement("summary","","Ver texto integral reconhecido"));
     const output=makeElement("textarea","qr-payload");output.readOnly=true;output.value=result.data.text||"";details.append(output);ocrResult.append(details);
