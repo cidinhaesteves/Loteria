@@ -93,48 +93,37 @@ function findNumbersInObject(value){
   return null;
 }
 function interpretQr(raw){
-  let contestNumber=null;
-  const contestMatch=raw.match(/(?:concurso|conc\.?|contest)\s*[:=#-]?\s*(\d{3,6})/i);
-  if(contestMatch)contestNumber=contestMatch[1];
-  let found=null;
-  try{const parsed=JSON.parse(raw);found=findNumbersInObject(parsed);if(!contestNumber&&parsed&&typeof parsed==="object")contestNumber=parsed.concurso||parsed.contest||null}catch{}
-  try{
-    const url=new URL(raw);
-    for(const key of ["dezenas","numeros","numbers","aposta","jogo","bet"]){
-      const val=url.searchParams.get(key);if(val){const arr=val.split(/[^0-9]+/).filter(Boolean);if(arr.length===6){try{found=normalizarDezenas(arr);break}catch{}}}
-    }
-    if(!contestNumber)contestNumber=url.searchParams.get("concurso")||url.searchParams.get("contest");
-  }catch{}
-  if(!found){
-    const labeled=raw.match(/(?:dezenas|n[uú]meros|aposta|jogo)\s*[:=]\s*([0-9][0-9\s,;.-]{7,})/i);
-    if(labeled){const arr=labeled[1].trim().split(/[^0-9]+/).filter(Boolean);if(arr.length===6){try{found=normalizarDezenas(arr)}catch{}}}
-  }
-  return {numbers:found,contest:contestNumber?String(contestNumber):"",raw};
+  const original=String(raw||"").trim();
+  const payload=original.replace(/^APOSTA\\s*/i,"").trim();
+  let data=null;
+  try{data=JSON.parse(payload)}catch{}
+  if(!data||typeof data!=="object"||Array.isArray(data))return {numbers:null,contestStart:"",contestEnd:"",data:null,raw:original};
+  const numbers=findNumbersInObject(data);
+  const contestStart=String(data.ci||data.concurso||data.contest||"").trim();
+  const contestEnd=String(data.cf||"").trim();
+  return {numbers,contestStart,contestEnd,data,raw:original};
 }
 function showQrPayload(raw){
   const parsed=interpretQr(raw);
   readResult.hidden=false;readResult.replaceChildren();
   if(!parsed.numbers){
-    readResult.append(makeElement("strong","","QR Code capturado, mas ainda não contém dezenas reconhecíveis."));
-    readResult.append(makeElement("p","","O código foi lido pela câmera, porém o conteúdo não informa seis dezenas em um formato que possamos validar. Nenhuma aposta foi cadastrada e nenhum prêmio foi declarado."));
-    const details=makeElement("details");details.append(makeElement("summary","","Ver conteúdo técnico lido"));
-    const output=makeElement("textarea","qr-payload");output.readOnly=true;output.value=raw;details.append(output);readResult.append(details);
-    scanStatus.textContent="QR Code lido. Aguardando validação do formato oficial do recibo CAIXA.";
+    readResult.append(makeElement("strong","","QR Code da CAIXA reconhecido."));
+    if(parsed.contestStart)readResult.append(makeElement("p","","Concurso inicial informado no código: "+parsed.contestStart));
+    if(parsed.contestEnd)readResult.append(makeElement("p","","Concurso final informado no código: "+parsed.contestEnd));
+    readResult.append(makeElement("p","","O QR Code contém identificadores do recibo, mas não trouxe as dezenas apostadas. Por isso, ainda não é possível confirmar quadra, quina, sena ou ausência de prêmio."));
+    readResult.append(makeElement("p","muted","A leitura da câmera está funcionando. A etapa que falta é consultar, de forma autorizada, o registro do bilhete na CAIXA usando os identificadores do código."));
+    scanStatus.textContent="QR Code reconhecido. Aposta ainda não conferida: faltam as dezenas do bilhete.";
     return;
   }
-  const bet={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),modality:"Mega-Sena",contest:parsed.contest,numbers:parsed.numbers.map(n=>String(n).padStart(2,"0")).join(" "),label:"Lido automaticamente pelo QR Code",origin:"qr",rawQr:raw,createdAt:new Date().toISOString()};
+  const bet={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),modality:"Mega-Sena",contest:parsed.contestStart,numbers:parsed.numbers.map(n=>String(n).padStart(2,"0")).join(" "),label:"Lido automaticamente pelo QR Code",origin:"qr",rawQr:raw,createdAt:new Date().toISOString()};
   const bets=loadBets();
   if(!bets.some(x=>x.rawQr===raw)){bets.unshift(bet);saveBets(bets)}
   render();
   readResult.append(makeElement("strong","","Aposta identificada automaticamente!"));
   readResult.append(makeElement("p","","Dezenas: "+bet.numbers));
-  readResult.append(makeElement("p","",parsed.contest?"Concurso identificado: "+parsed.contest:"Concurso não identificado no QR Code."));
-  if(parsed.contest){
-    const card=[...list.querySelectorAll(".bet")].find(el=>el.textContent.includes(bet.numbers));
-    if(card){const button=card.querySelector(".check-button");if(button)conferirCartela(bet,card,button)}
-  }else{
-    readResult.append(makeElement("p","muted","A aposta foi salva. Para confirmar se houve prêmio, ainda precisamos identificar o concurso correspondente no recibo."));
-  }
+  readResult.append(makeElement("p","",parsed.contestStart?"Concurso: "+parsed.contestStart:"Concurso não identificado no QR Code."));
+  const card=[...list.querySelectorAll(".bet")].find(el=>el.textContent.includes(bet.numbers));
+  if(card){const button=card.querySelector(".check-button");if(button)conferirCartela(bet,card,button)}
   scanStatus.textContent="Leitura concluída. A aposta foi salva sem digitação.";
 }
 async function scanLoop(){
