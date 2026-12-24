@@ -9,3 +9,5 @@
 .qr-read-result{margin-top:14px;padding:14px;border:1px solid #b9d6c2;background:#f0f7f1;border-radius:10px;font-size:13px}
 .qr-read-result p{line-height:1.5}
 .qr-payload{width:100%;min-height:100px;margin-top:8px;resize:vertical;font-size:12px}
+
+.ocr-actions{margin-top:10px}.ocr-actions button:disabled{opacity:.55;cursor:wait}
