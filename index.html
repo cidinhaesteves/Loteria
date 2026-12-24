@@ -6,11 +6,12 @@
   <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
   <title>Confere Loterias</title>
   <script src="./assets/jsQR.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js" defer></script>
 </head>
 <body>
-  <header class="topbar"><div class="brand"><img src="./assets/icon.svg" alt="" width="42" height="42"><div><strong>CONFERE LOTERIAS</strong><small>Organize suas apostas com praticidade</small></div></div><span class="version">V1.2 • Leitor QR Code</span></header>
+  <header class="topbar"><div class="brand"><img src="./assets/icon.svg" alt="" width="42" height="42"><div><strong>CONFERE LOTERIAS</strong><small>Organize suas apostas com praticidade</small></div></div><span class="version">V1.3 • QR Code + OCR local</span></header>
   <main class="container">
-    <section class="hero"><div><p class="eyebrow">SEU CONFERIDOR DE APOSTAS</p><h1>Suas apostas, organizadas em um só lugar.</h1><p>Leia o QR Code do recibo com a câmera. O aplicativo identifica a aposta e inicia a conferência automaticamente quando o código fornece os dados necessários.</p></div><div class="hero-mark" aria-hidden="true">✓</div></section>
+    <section class="hero"><div><p class="eyebrow">SEU CONFERIDOR DE APOSTAS</p><h1>Suas apostas, organizadas em um só lugar.</h1><p>Leia o QR Code e reconheça os dados impressos do recibo pela câmera. O OCR processa a imagem no próprio aparelho, sem enviar a fotografia para um servidor.</p></div><div class="hero-mark" aria-hidden="true">✓</div></section>
     <section class="notice" role="status"><strong>Importante:</strong> os jogos ficam salvos neste dispositivo. A conferência da Mega-Sena compara as dezenas com o histórico importado; não substitui a validação do recibo nem a confirmação oficial de prêmio pela CAIXA.</section>
     <section class="panel">
       <div class="section-heading"><div><p class="eyebrow">NOVA APOSTA</p><h2>Cadastrar jogo</h2></div><span class="step">01</span></div>
@@ -21,7 +22,7 @@
         <label>Identificação (opcional)<input id="label" placeholder="Ex.: Bolão de sábado"></label>
       </div>
       <div class="actions"><button class="primary" type="submit">Salvar aposta</button><button class="secondary" type="button" id="scan-button">Abrir câmera e ler QR Code</button><input id="qr-input" class="visually-hidden" type="file" accept="image/*" capture="environment"></div>
-      <p class="small muted" id="scan-status" aria-live="polite">A câmera será aberta quando você tocar no botão. Permita o acesso à câmera quando o navegador solicitar.</p><div id="qr-camera-panel" class="qr-camera-panel" hidden><div class="camera-heading"><strong>Leitor de QR Code</strong><button class="camera-close" type="button" id="stop-scan-button">Fechar câmera</button></div><video id="qr-video" playsinline muted></video><p class="small muted">Enquadre o QR Code inteiro dentro da imagem e mantenha o celular firme.</p></div><div id="qr-read-result" class="qr-read-result" role="status" aria-live="polite" hidden></div></form>
+      <div class="ocr-actions"><button class="secondary" type="button" id="ocr-button">Ler volante completo pela câmera</button></div><p class="small muted" id="scan-status" aria-live="polite">A câmera será aberta quando você tocar no botão. Permita o acesso à câmera quando o navegador solicitar.</p><div id="qr-camera-panel" class="qr-camera-panel" hidden><div class="camera-heading"><strong>Leitor de QR Code</strong><button class="camera-close" type="button" id="stop-scan-button">Fechar câmera</button></div><video id="qr-video" playsinline muted></video><p class="small muted">Enquadre o QR Code inteiro dentro da imagem e mantenha o celular firme.</p></div><div id="ocr-result" class="qr-read-result" hidden></div><div id="qr-read-result" class="qr-read-result" role="status" aria-live="polite" hidden></div></form>
     </section>
     <section class="panel"><div class="section-heading"><div><p class="eyebrow">SEU HISTÓRICO</p><h2>Apostas cadastradas <span id="bet-count" class="count">0</span></h2></div><button class="text-button" id="export-button" type="button">Exportar dados</button></div><div id="bets-list" class="bets-list"><div class="empty">Você ainda não cadastrou apostas.</div></div></section>
     <section class="panel roadmap"><p class="eyebrow">PRÓXIMAS ETAPAS</p><h2>O que vamos desenvolver</h2><ol><li>Conferência e atualização das demais modalidades.</li><li>Regras completas de premiação de cada jogo.</li><li>Validar os formatos reais dos QR Codes dos recibos CAIXA para extrair dezenas e concurso automaticamente.</li><li>Testes com recibos reais e concursos conhecidos.</li></ol></section>
